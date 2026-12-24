@@ -1,4 +1,10 @@
-# The institutional cost of forgetting
+---
+layout: "reading"
+title: "The institutional cost of forgetting"
+series: "Essays"
+topic: "What a company knows"
+position: 22
+---
 
 An organization can forget how to innovate by remembering all its failures.
 
@@ -23,7 +29,3 @@ All five have been categorized under “doesn’t work.”
 Now, if this individual were to leave, the organization runs the risk of repeating the same mistake. If he stays, what are the chances of the organization missing out on an opportunity?
 
 What should an organization be allowed to forget?
-
----
-
-[All essays](index.html) · [Next](inventions.html)

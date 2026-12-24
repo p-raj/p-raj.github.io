@@ -1,8 +1,16 @@
+---
+layout: "reading"
+title: "Abstraction"
+series: "Earlier notes"
+topic: "Software and interfaces"
+position: 1
+---
+
 Thought: Abstraction in software and business.
 
-Abstraction, in general, makes software and businesses brittle by abstracting away the first principles, fundamentals, and bugs of the underlying system. 
+Abstraction, in general, makes software and businesses brittle by abstracting away the first principles, fundamentals, and bugs of the underlying system.
 
-Abstraction makes it easier for software or businesses to get adopted. This is an incrementalist view. 
+Abstraction makes it easier for software or businesses to get adopted. This is an incrementalist view.
 
 However, disruption comes not from going abstract but by going deep. 
 

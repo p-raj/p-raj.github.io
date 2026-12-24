@@ -1,0 +1,60 @@
+---
+layout: default
+---
+{% assign sections = site.sections %}
+{% unless page.listing == 'all' %}
+  {% assign sections = page.listing | split: '|' %}
+{% endunless %}
+{% assign body = '' %}
+<aside class="rail" aria-label="Index">
+  <div class="meta">Index</div>
+  {% for section in sections %}
+    {% assign entries = site.pages | where: 'series', section | sort: 'position' %}
+    {% assign topics = entries | map: 'topic' | uniq %}
+    <a class="group" href="#{{ section | slugify }}">{{ section }} <small>{{ entries.size }}</small></a>
+    {% unless section == 'Questions 2026' %}
+      {% for topic in topics %}
+        <a href="#{{ topic | slugify }}">{{ topic }}</a>
+      {% endfor %}
+    {% endunless %}
+    {% capture chapter %}
+    <section id="{{ section | slugify }}">
+      {% if page.listing == 'all' %}<h2>{{ section }}</h2>{% else %}<h1>{{ section }}</h1>{% endif %}
+      {% if section == 'Questions 2026' %}
+        <p class="intro">A question a day on Hacker News, inspired by <a href="https://www.edge.org/annual-questions">Edge</a>. I asked Astra what it thought my answers would be. I’m still figuring out which answers I agree with.</p>
+      {% endif %}
+      {% for topic in topics %}
+        <h3 class="meta" id="{{ topic | slugify }}">{{ topic }}</h3>
+        <ol>
+        {% for item in entries %}
+          {% if item.topic == topic %}
+            <li><a href="{{ item.url }}"><small>{% if item.day %}Dec {{ item.day }}{% else %}{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}{% endif %}</small><span>{{ item.title | escape }}</span></a></li>
+          {% endif %}
+        {% endfor %}
+        </ol>
+      {% endfor %}
+    </section>
+    {% endcapture %}
+    {% assign body = body | append: chapter %}
+  {% endfor %}
+</aside>
+<div>
+  {% if page.listing == 'all' %}
+    <div class="lead" id="things-i-keep-coming-back-to">
+      <div class="meta">Things I keep coming back to</div>
+      <h1><a href="/essays/version-control.html">I have opinions I don’t remember forming.</a></h1>
+      <a class="more" href="/essays/version-control.html">Intellectual version control →</a>
+    </div>
+  {% endif %}
+  {{ body }}
+</div>
+<aside class="side">
+  <div class="meta">In the margins</div>
+  {% if page.listing == 'Questions 2026' %}
+    <a href="https://www.edge.org/annual-questions">Edge annual questions ↗</a>
+  {% else %}
+    <a href="/essays/database.html">How do you query a disagreement?</a>
+    <a href="/essays/trust.html">How often do we interrupt somebody’s work to find out if he’s working?</a>
+    <a href="/essays/curiosity.html">Is lack of focus a side effect of compounding?</a>
+  {% endif %}
+</aside>

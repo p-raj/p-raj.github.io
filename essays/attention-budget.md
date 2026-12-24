@@ -1,4 +1,10 @@
-# Idea: An attention budget for software
+---
+layout: "reading"
+title: "An attention budget for software"
+series: "Essays"
+topic: "Time and attention"
+position: 17
+---
 
 Every module of an application has a very good reason to interrupt the same user.
 
@@ -20,7 +26,3 @@ Another problem. I might be using 20 such applications.
 Who should own this configuration? The application, the OS or the user?
 
 (How many times have you been interrupted by an application asking for permission to send you notifications?)
-
----
-
-[All essays](index.html) · [Next](saved-time.html)

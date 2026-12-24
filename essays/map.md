@@ -1,4 +1,10 @@
-# The map, the territory and the user interface
+---
+layout: "reading"
+title: "The map, the territory and the user interface"
+series: "Essays"
+topic: "What we can see"
+position: 10
+---
 
 “The map is not the territory.”
 
@@ -19,7 +25,3 @@ How many of the processes followed in an organization today can be traced back t
 And what happens when you sit down with the customer to gather requirements for a new software?
 
 “Feature request — provision to adjust excess payments against future purchases.”
-
----
-
-[All essays](index.html) · [Next](representations.html)

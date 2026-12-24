@@ -1,4 +1,10 @@
-# Study to build, build to study
+---
+layout: "reading"
+title: "Study to build, build to study"
+series: "Essays"
+topic: "Learning by building"
+position: 3
+---
 
 How much C++ should I know before I start building a database?
 
@@ -15,7 +21,3 @@ One change I would like to make to the curriculum. Let the student carry forward
 Eg. build a small store. Study data structures, change the way you store and retrieve the inventory. Study networking, open another store. Study databases, figure out how you ended up selling the same item twice.
 
 How much of the software you wrote in the first semester would you retain by the end of the fourth year?
-
----
-
-[All essays](index.html) · [Next](right-to-struggle.html)

@@ -1,4 +1,11 @@
-# What's your dangerous idea? — 2026
+---
+layout: "reading"
+title: "What's your dangerous idea?"
+series: "Questions 2026"
+topic: "December 2026"
+position: 11
+day: 23
+---
 
 Some problems are too profitable to solve.
 
@@ -27,7 +34,3 @@ Who, amongst us, has an incentive to go back to the customer and the developer s
 *December 23, 2026 · [Edge question](https://www.edge.org/annual-question/what-is-your-dangerous-idea)*
 
 *This is an attempt to answer the question with Astra’s help. I’m still figuring out which parts I agree with.*
-
----
-
-[Questions 2026](index.html)

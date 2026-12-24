@@ -1,4 +1,12 @@
-# Thought: Technological Shifts
+---
+layout: "reading"
+title: "The return of desktop computing"
+series: "Earlier notes"
+topic: "Software and interfaces"
+position: 5
+---
+
+## Thought: Technological Shifts
 
 Do we need a software backend to handle the data?
 
@@ -11,7 +19,7 @@ Data ownership, data store, data transfer is still the most talked about topic i
 
 If backend were to be used only to integrate and share the data, while keeping a hold on your owned data and software, it would fundamentally change how the software is developed right now. 
 
-# Return of desktop computing
+## Return of desktop computing
 - tabs, iPhone have a local storage and compute power
 - data on a saas vendor is never safe
 
@@ -27,4 +35,3 @@ My thinking
 - Upgrading a software is tough, providing an upgraded version to support new OS, installing an upgraded version does not interest a user. Takes up time and bandwidth. 
 
 Q: Why would someone choose a desktop software? Then vs now?
-

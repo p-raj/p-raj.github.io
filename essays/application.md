@@ -1,4 +1,10 @@
-# What remains of an application?
+---
+layout: "reading"
+title: "What remains of an application?"
+series: "Essays"
+topic: "Building software"
+position: 27
+---
 
 If I could get software built for free, would I still pay for a SaaS subscription?
 
@@ -18,7 +24,3 @@ Multiply this by the number of people in an organization. Add to this the unders
 I can regenerate the software over a weekend. How long would it take to regenerate this understanding?
 
 Q: What part of a software product, if any, can be generated on demand and discarded immediately after use?
-
----
-
-[All essays](index.html) · [Next](control.html)

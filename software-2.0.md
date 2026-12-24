@@ -1,4 +1,12 @@
-# Software 2.0: Data -> Information
+---
+layout: "reading"
+title: "Software 2.0"
+series: "Earlier notes"
+topic: "Software and interfaces"
+position: 4
+---
+
+## Software 2.0: Data -> Information
 
 - Use automation to execute repeat tasks faster
 	- AI, ML, DL
@@ -32,7 +40,7 @@
 
 ===========================
 
-# SOFTWARE 2.0
+## SOFTWARE 2.0
 
 - Browser 2.0
 - Mail 2.0

@@ -1,4 +1,10 @@
-# Can you build a machine that produces inventions?
+---
+layout: "reading"
+title: "Can you build a machine that produces inventions?"
+series: "Essays"
+topic: "What a company knows"
+position: 23
+---
 
 How long can a company afford to be curious about a problem it has already solved for the customer?
 
@@ -23,7 +29,3 @@ The team building the product is interested in getting the report to the custome
 The customer might need the report by tomorrow morning.
 
 How do you finance the curiosity of the other two?
-
----
-
-[All essays](index.html) · [Next](complexity.html)

@@ -1,4 +1,12 @@
-# NoDo <Note-Doc>
+---
+layout: "reading"
+title: "NoDo"
+series: "Earlier notes"
+topic: "Software and interfaces"
+position: 9
+---
+
+## NoDo <Note-Doc>
 
 > Fastest, most performant, individual contribution space, that evolves with contributors
 
@@ -18,7 +26,7 @@ The collaboration built on top of the Notes is flawed, this makes the standalone
 NoDo is an old way of thinking about the notes, that is notes as standalone software, and fundamentally a new way of thinking about how to add collaboration to the notes. Collaboration should not be a performance overhead or distraction, every new node or collaborator should add value to the complete doc.
 
   
-# NoDo is a replacement for - Paper, Confluence, GDocs, Coda?
+## NoDo is a replacement for - Paper, Confluence, GDocs, Coda?
 
 ## Use Case -
 - A personal [ Notes + Tasks ] writing app

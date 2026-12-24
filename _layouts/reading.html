@@ -1,0 +1,45 @@
+---
+layout: default
+---
+{% assign entries = site.pages | where: 'series', page.series | sort: 'position' %}
+{% assign older = nil %}
+{% for item in entries %}
+  {% if item.url == page.url %}
+    {% assign number = forloop.index %}
+    {% unless forloop.first %}
+      {% assign previous = forloop.index0 | minus: 1 %}
+      {% assign older = entries[previous] %}
+    {% endunless %}
+    {% assign newer = entries[number] %}
+    {% break %}
+  {% endif %}
+{% endfor %}
+<aside class="rail">
+  <a class="meta" href="/#{{ page.topic | slugify }}">← {{ page.series }}</a>
+  <p class="topic">{{ page.topic }}</p>
+  <small>{% if number < 10 %}0{% endif %}{{ number }} / {{ entries.size }}</small>
+</aside>
+<article{% if page.thought %} class="short"{% endif %}>
+  <div class="meta">{% if page.day %}December {{ page.day }}, 2026{% elsif page.thought %}Thought{% else %}{{ page.series }}{% endif %}</div>
+  <h1>{{ page.title | escape }}</h1>
+  <div class="body">{{ content }}</div>
+  <nav class="pager" aria-label="Continue reading">
+    {% if older %}<a href="{{ older.url }}"><small>← Previous</small>{{ older.title | escape }}</a>{% endif %}
+    {% if newer %}<a href="{{ newer.url }}"><small>Next →</small>{{ newer.title | escape }}</a>{% endif %}
+  </nav>
+</article>
+<aside class="side">
+  <div class="meta">Read alongside</div>
+  {% assign candidates = entries | where: 'topic', page.topic %}
+  {% if page.alongside %}
+    {% assign candidates = site.pages | where_exp: 'post', 'page.alongside contains post.url' %}
+  {% endif %}
+  {% assign shown = 0 %}
+  {% for candidate in candidates %}
+    {% unless candidate.url == page.url or candidate.url == older.url or candidate.url == newer.url %}
+      <a href="{{ candidate.url }}">{{ candidate.title | escape }}</a>
+      {% assign shown = shown | plus: 1 %}
+      {% if shown == 3 %}{% break %}{% endif %}
+    {% endunless %}
+  {% endfor %}
+</aside>

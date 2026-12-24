@@ -1,8 +1,16 @@
-# Bad Ideas
+---
+layout: "reading"
+title: "Bad ideas and other desktop notes"
+series: "Earlier notes"
+topic: "Work and communication"
+position: 21
+---
+
+## Bad Ideas
 
 You need bad ideas as much as you need the good ideas from your discussion with the team.
 
-I used to despise the people coming up with shitty ideas, ideas that clearly did not align with the goal or even are within the boundaries of the discussion. 
+I used to despise the people coming up with shitty ideas, ideas that clearly did not align with the goal or even are within the boundaries of the discussion.
 
 I have now realized is that every bad idea helps you and your team build a good idea into a great idea, bad ideas nudges your good idea in a proper direction. 
 
@@ -14,7 +22,7 @@ A bad idea is only bad in one context, it could be a great idea in some other co
 
 ================
 
-# When to communicate?
+## When to communicate?
 The cost of communication is quite high, in terms of time and error. 
 
 While reaching a decision there should be a lot of communication and a lot of discussion. 
@@ -27,12 +35,12 @@ Balance between - Anxiety-threshold v/s communication-time.
 
 ================
 
-# History of successful outcomes: 
+## History of successful outcomes:
 Single Dedicated Industry => Merging 2 Industries => Merging 3 Industries. Just like an organism, the industries are going to get more complex over time.
 
 ================
 
-# Starting from the scratch
+## Starting from the scratch
 
 the greatest Chemist, physicist, mathematicians, of whom theories (without proof) are validated today and are deemed as genius who lived a long time ago and saw the future. 
 
@@ -53,7 +61,7 @@ Think from your past experiences, any small/big idea built up from scratch would
 
 ================
 
-# Desktop Ideas
+## Desktop Ideas
 
 1. Pen and paper mockups to code (a startup) (a product)
 1. Pen-paper diagrams to UML diagrams (https://github.com/knsv/mermaid)
@@ -83,7 +91,7 @@ logos abstract out the complex details to represent everything with just a symbo
 13. Fix the Videos (udacity) <-> 
 what you have spoken <=> transcript ! modify transcript to regenerate the videos
 
-# Thoughts - 
+## Thoughts -
 
 Karma - your positive influence on the world, friends, enemies, strangers alike. 
 
@@ -94,12 +102,12 @@ While performing your karma, always be mindful about the influence, the good it 
 
 ==================
 
-# Thoughts - 
+## Thoughts -
 There needs to be sometime between Google and duck duck go, I only care about a few private things and duck duck go takes privacy to the extreme
 
 ==================
 
-# Thoughts
+## Thoughts
 - VR, AI, Crypto and the future of the society.
 - With AI infiltrating the work, initially starting to automate with what the human can think in a second, to what a human can think in a life time. 
 	- This means job loss, for most of the people.
@@ -112,5 +120,5 @@ There needs to be sometime between Google and duck duck go, I only care about a 
 
 ==================
 
-# Thoughts
-data that can govern the user behaviour, such as restaurant ratings and all should not come under a company, it should be open and honest data. blockchain based zomato ratings. 
+## Thoughts
+data that can govern the user behaviour, such as restaurant ratings and all should not come under a company, it should be open and honest data. blockchain based zomato ratings.

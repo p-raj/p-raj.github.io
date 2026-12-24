@@ -1,4 +1,11 @@
-# What questions are you asking yourself? — 2026
+---
+layout: "reading"
+title: "What questions are you asking yourself?"
+series: "Questions 2026"
+topic: "December 2026"
+position: 2
+day: 14
+---
 
 A few of them, in no particular order.
 
@@ -32,7 +39,3 @@ I am also curious as to which of these questions I would still be asking myself 
 *December 14, 2026 · [HN discussion](https://news.ycombinator.com/item?id=50890738)*
 
 *This is an attempt to answer the question with Astra’s help. I’m still figuring out which parts I agree with.*
-
----
-
-[Questions 2026](index.html) · [Next](what-is-the-most-important-invention-in-the-past-2000-years-2026.html)

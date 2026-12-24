@@ -1,4 +1,11 @@
-# What cannot be stored in a database?
+---
+layout: "reading"
+title: "What cannot be stored in a database?"
+series: "Essays"
+topic: "What we can see"
+position: 9
+alongside: ["/numbered-soul.html", "/essays/representations.html", "/abstraction.html"]
+---
 
 How do you query a disagreement?
 
@@ -13,7 +20,3 @@ A very interesting thing has happened here. While storing the information I was 
 Probably the person writing the query has already made that decision.
 
 Who asked him?
-
----
-
-[All essays](index.html) · [Next](map.html)

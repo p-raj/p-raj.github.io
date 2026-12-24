@@ -1,4 +1,10 @@
-# Different representations of the same truth
+---
+layout: "reading"
+title: "Different representations of the same truth"
+series: "Essays"
+topic: "What we can see"
+position: 11
+---
 
 Draw a rectangle. Put another rectangle inside it, a little towards the left.
 
@@ -19,7 +25,3 @@ I think we get unnecessarily attached to the idea of having a common language.
 If I point at a button and the agent says, “This one?”, and the right button lights up on my screen, we seem to have done fairly well for ourselves.
 
 What language did we just speak?
-
----
-
-[All essays](index.html) · [Next](abstraction.html)

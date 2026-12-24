@@ -1,4 +1,12 @@
-# Thought: Why Productivity Tools Are a Bad Business
+---
+layout: "reading"
+title: "Unproductive"
+series: "Earlier notes"
+topic: "Work and communication"
+position: 19
+---
+
+## Thought: Why Productivity Tools Are a Bad Business
 
 What's the baseline of productivity? What's the peak for productivity? How do we define productivity for work?
 
@@ -34,7 +42,7 @@ Top managers should have tools to simulate team KPIs and see the long-term impac
 
 ====
 
-# Productivity Tools
+## Productivity Tools
 Productivity tools would be the wave in a down-turn market. When companies are cutting all costs, people would start looking for alternatives that are cheap, offer a lot of basic features, and combine products together.
 
 Bundled SaaS is a good choice.

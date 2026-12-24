@@ -1,6 +1,14 @@
+---
+layout: "reading"
+title: "A new decade. Any predictions?"
+series: "Earlier notes"
+topic: "Products and markets"
+position: 18
+---
+
 Here are the grammatically corrected predictions:
 
-# Future: Keep an eye on
+## Future: Keep an eye on
 https://news.ycombinator.com/item?id=21944518
 
 2020

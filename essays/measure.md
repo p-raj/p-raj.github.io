@@ -1,4 +1,10 @@
-# What can we measure without distorting it?
+---
+layout: "reading"
+title: "What can we measure without distorting it?"
+series: "Essays"
+topic: "What we can see"
+position: 13
+---
 
 Give it a number, take its soul.
 
@@ -11,7 +17,3 @@ If yes, I have a very strong incentive to never revisit a problem I have solved 
 If no, what does the count signify?
 
 Interestingly, the problems I was unable to solve the second time around are the ones I am most interested in keeping a count of.
-
----
-
-[All essays](index.html) · [Next](notification.html)

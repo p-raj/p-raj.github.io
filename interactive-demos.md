@@ -1,4 +1,12 @@
-# Problem: Q&A handling while presenting a recorded demo
+---
+layout: "reading"
+title: "Interactive demos"
+series: "Earlier notes"
+topic: "Products and markets"
+position: 14
+---
+
+## Problem: Q&A handling while presenting a recorded demo
 
 The video should automatically pause when someone asks a question, the question and the answer should get recorded and transcribed, and video should resume when the discussion is over
 

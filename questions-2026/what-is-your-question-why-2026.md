@@ -1,4 +1,11 @@
-# What is your question? Why? — 2026
+---
+layout: "reading"
+title: "What is your question? Why?"
+series: "Questions 2026"
+topic: "December 2026"
+position: 7
+day: 19
+---
 
 How close can we get to building things at the speed of thought?
 
@@ -19,7 +26,3 @@ Why this question? I think I have lost out on a lot of interesting problems in t
 *December 19, 2026 · [HN discussion](https://news.ycombinator.com/item?id=50965661)*
 
 *This is an attempt to answer the question with Astra’s help. I’m still figuring out which parts I agree with.*
-
----
-
-[Questions 2026](index.html) · [Next](what-are-the-most-pressing-scientific-issues-facing-the-world-today-2026.html)

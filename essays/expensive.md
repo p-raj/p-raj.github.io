@@ -1,4 +1,10 @@
-# When understanding costs more than production
+---
+layout: "reading"
+title: "When understanding costs more than production"
+series: "Essays"
+topic: "Building software"
+position: 26
+---
 
 “Can you make this change?”
 
@@ -23,7 +29,3 @@ Interesting feature.
 An agent can give me three different implementations. I have to sit down and figure out which of the three behaviors I’m willing to explain to the customer. And there’s a good chance I’ll think of the fourth case while explaining it to him.
 
 What would I pay more for at this point? A fourth implementation or a demonstration of the three ways in which two people could walk away from the same conversation having understood two entirely different things?
-
----
-
-[All essays](index.html) · [Next](application.html)

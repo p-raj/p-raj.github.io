@@ -1,4 +1,10 @@
-# The things I couldn’t build
+---
+layout: "reading"
+title: "The things I couldn’t build"
+series: "Essays"
+topic: "Learning by building"
+position: 1
+---
 
 I feel I am a better thinker than a builder.
 
@@ -17,7 +23,3 @@ I still feel there’s something to the idea. The vision itself was quite grand 
 Now, which skill was I supposed to go back and acquire?
 
 There’s another possibility that I hadn’t considered. How much of what I call thinking about a product actually happens while I am building it? If I give up halfway through building it, how do I know I was done thinking?
-
----
-
-[All essays](index.html) · [Next](whole-system.html)

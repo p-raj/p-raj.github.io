@@ -1,6 +1,14 @@
-# Thought: Software (UI), at present - 
+---
+layout: "reading"
+title: "UI today"
+series: "Earlier notes"
+topic: "Software and interfaces"
+position: 3
+---
 
-Software needs to be balanced, like a flat bench, or it topples —> solves one problem and over-fits for the problem. 
+## Thought: Software (UI), at present -
+
+Software needs to be balanced, like a flat bench, or it topples —> solves one problem and over-fits for the problem.
 
 There is something very limiting about all the softwares, that they are not easy to extend, especially by their users
 

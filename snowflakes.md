@@ -1,4 +1,12 @@
-# Project: Snowflakes | Private Social network for outliers
+---
+layout: "reading"
+title: "Snowflakes"
+series: "Earlier notes"
+topic: "People and ideas"
+position: 35
+---
+
+## Project: Snowflakes | Private Social network for outliers
 - Society carves an individual in its own image
 - In a group, individual identity gets lost. A group has its own individuality, the participants conform to this identity
 - It's not easy for a node to break-out of the group
@@ -11,7 +19,7 @@
   - How to help such individuals find their network?
   - How  to help such individuals to get to a point where they can express their feelings, clearly; and ask their questions, openly?
 
-# Solution:
+## Solution:
 - A private social network. to find and join a group
   - you have to answer a set of questions: about beliefs, or feeling
   - you have to put forward your own set of questions, feelings and beliefs
@@ -20,6 +28,5 @@
   - their answers would be exposed to you
   - now if both sides accept the answers, you become a part of your group.
 
-# In the Wild
+## In the Wild
 https://techcrunch.com/2020/11/17/yubo-could-be-the-next-big-social-app-as-it-raises-47-5-million/
-

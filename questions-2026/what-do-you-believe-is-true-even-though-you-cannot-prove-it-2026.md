@@ -1,4 +1,11 @@
-# What do you believe is true even though you cannot prove it? — 2026
+---
+layout: "reading"
+title: "What do you believe is true even though you cannot prove it?"
+series: "Questions 2026"
+topic: "December 2026"
+position: 10
+day: 22
+---
 
 How many ideas never occurred to me because I didn’t know how to execute them?
 
@@ -17,7 +24,3 @@ How long does it take for an improvement in our capabilities to reflect in our i
 *December 22, 2026 · [HN discussion](https://news.ycombinator.com/item?id=51005919)*
 
 *This is an attempt to answer the question with Astra’s help. I’m still figuring out which parts I agree with.*
-
----
-
-[Questions 2026](index.html) · [Next](whats-your-dangerous-idea-2026.html)

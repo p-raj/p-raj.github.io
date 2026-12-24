@@ -1,4 +1,10 @@
-# What was I doing when I was available?
+---
+layout: "reading"
+title: "What was I doing when I was available?"
+series: "Essays"
+topic: "Time and attention"
+position: 20
+---
 
 2 PM to 5 PM — Available.
 
@@ -17,7 +23,3 @@ If I were to zoom out of the timeline, from a day to a week to a year, at what p
 At the time of writing the note I had no clue I would be spending the next two years working on it.
 
 Does that mean the representation of my past should keep changing as I go about building my future?
-
----
-
-[All essays](index.html) · [Next](company-mind.html)

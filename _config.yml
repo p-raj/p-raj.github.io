@@ -1,3 +1,12 @@
-theme: jekyll-theme-minimal
-title: inf.. 
+title: inf..
 description: brain-dump that's rarely reread or edited or even updated
+sections:
+  - Essays
+  - Questions 2026
+  - Earlier notes
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default

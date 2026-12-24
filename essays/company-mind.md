@@ -1,4 +1,11 @@
-# Does a company have a mind?
+---
+layout: "reading"
+title: "Does a company have a mind?"
+series: "Essays"
+topic: "What a company knows"
+position: 21
+alongside: ["/essays/forgetting.html", "/essays/trust.html", "/villagers.html"]
+---
 
 If the information is available with the employees, is it also available to the company?
 
@@ -27,7 +34,3 @@ My current favorite candidate is the point at which somebody walks up to the pro
 I’m equally uncomfortable with that definition. A person can know exactly what’s wrong with him and continue doing it for years.
 
 Maybe companies do have a mind.
-
----
-
-[All essays](index.html) · [Next](forgetting.html)

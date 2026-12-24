@@ -1,4 +1,11 @@
-# Thought: Should everything be made easy?
+---
+layout: "reading"
+title: "Should everything be made easy?"
+series: "Essays"
+topic: "Learning by building"
+position: 4
+alongside: ["/essays/helping.html", "/essays/study-to-build.html", "/problem-solution.html"]
+---
 
 Some problems are worth having.
 
@@ -17,7 +24,3 @@ What happens when the cost of performing an activity becomes negligible, but the
 Q: How do we differentiate between the activities that need to be automated and the ones that need to be performed?
 
 Q: Is struggling a feature of learning?
-
----
-
-[All essays](index.html) · [Next](helping.html)

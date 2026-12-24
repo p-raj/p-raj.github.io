@@ -1,7 +1,15 @@
-# Problem: solve documentation challenge
+---
+layout: "reading"
+title: "Documentation"
+series: "Earlier notes"
+topic: "Work and communication"
+position: 23
+---
 
-- up-to-date documentation 
-- Reference 
+## Problem: solve documentation challenge
+
+- up-to-date documentation
+- Reference
 - How tos
 - Tutorial 
 - FAQ 
@@ -17,7 +25,7 @@ Further, how can that be a product doc, how can that be a customer-support refer
 - Documentation as a monitoring solution. 
 
   
-# Idea: Automatically document the code
+## Idea: Automatically document the code
 
 - git commit keeps a track of changes made to the code
 - git commit message keeps a track of the \[#issue\]
@@ -33,7 +41,7 @@ Align the engineering team with sales, and the customer\]
 - [remote](https://buffer.com/resources/asynchronous-meetings/)\
 - [first](https://www.loom.com/blog/asynchronous-meeting) companies have been moving their meetings, stand ups, onboarding and kick-offs to be asynchronous. It’s not a silver bullet, but makes a lot of sense when your team is spread out across many timezones. Inspired by this, we’ve tried to combine async standup meetings with a local “Stackoverflow” and came up with what we call “Developer Logs”.
 
-# Project Progress-Bar
+## Project Progress-Bar
 
 For every tech tutorial out there, there should be a parallel track progress bar which can provide the user with a set of questions. Based on the quality of the user's answers, the progress bar should suggest the proper track.
 

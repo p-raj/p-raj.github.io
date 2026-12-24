@@ -1,4 +1,11 @@
-# What is today's most important unreported story? — 2026
+---
+layout: "reading"
+title: "What is today's most important unreported story?"
+series: "Questions 2026"
+topic: "December 2026"
+position: 4
+day: 16
+---
 
 We can generate software faster than we can comprehend it.
 
@@ -19,7 +26,3 @@ I think there’s a huge opportunity here for people studying human comprehensio
 *December 16, 2026 · [HN discussion](https://news.ycombinator.com/item?id=50918296)*
 
 *This is an attempt to answer the question with Astra’s help. I’m still figuring out which parts I agree with.*
-
----
-
-[Questions 2026](index.html) · [Next](what-questions-have-disappeared-2026.html)

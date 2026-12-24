@@ -1,4 +1,11 @@
-# What now? — 2026
+---
+layout: "reading"
+title: "What now?"
+series: "Questions 2026"
+topic: "December 2026"
+position: 6
+day: 18
+---
 
 The data is available in real time. The decision is still taken on Monday.
 
@@ -17,7 +24,3 @@ Starting from scratch, for me, would also mean having to justify the introductio
 *December 18, 2026 · [HN discussion](https://news.ycombinator.com/item?id=50951492)*
 
 *This is an attempt to answer the question with Astra’s help. I’m still figuring out which parts I agree with.*
-
----
-
-[Questions 2026](index.html) · [Next](what-is-your-question-why-2026.html)

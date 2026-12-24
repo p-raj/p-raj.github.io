@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} · {{ site.title }}</title>
+  <link rel="preload" href="/assets/fonts/newsreader-roman.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/assets/fieldnotes.css">
+</head>
+<body id="top">
+  <a class="skip" href="#reading">Skip to content</a>
+  <header><div>
+    <a class="logo" href="/">inf<span>..</span></a>
+    <nav aria-label="Collections">
+      {% for section in site.sections %}
+        <a href="/#{{ section | slugify }}"{% if page.series == section or page.listing == section %} aria-current="true"{% endif %}>{{ section }}</a>
+      {% endfor %}
+    </nav>
+    <a class="git" href="https://github.com/p-raj">GitHub ↗</a>
+  </div></header>
+  <main id="reading">
+    {% if page.listing or page.series %}
+      {{ content }}
+    {% else %}
+      <article style="grid-column: 2"><div class="body">{{ content }}</div></article>
+    {% endif %}
+  </main>
+  <footer><a href="/">inf.. / PR</a><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

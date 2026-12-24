@@ -1,4 +1,12 @@
-# Thought: Value of Clarifying Decisions
+---
+layout: "reading"
+title: "Bad decisions"
+series: "Earlier notes"
+topic: "Work and communication"
+position: 24
+---
+
+## Thought: Value of Clarifying Decisions
 
 If one can't justify their decision in the clearest terms, and since communication has a tendency to get distorted, the people directly or indirectly affected, or those executing the decisions, would either:
 

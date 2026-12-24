@@ -1,4 +1,10 @@
-# Where does the time saved by technology go?
+---
+layout: "reading"
+title: "Where does the time saved by technology go?"
+series: "Essays"
+topic: "Time and attention"
+position: 18
+---
 
 The less time it takes me to build something, the more pending work I have.
 
@@ -13,7 +19,3 @@ How much time did I save?
 Another thought. If I am working for an organization and I automate a part of my job, the organization has additional capacity at its disposal. If I am working for myself, I have additional time at my disposal.
 
 Is there any difference in the way the two of us end up utilizing my time?
-
----
-
-[All essays](index.html) · [Next](shrinking-future.html)

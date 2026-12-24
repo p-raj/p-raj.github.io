@@ -1,4 +1,10 @@
-# What would I spend twenty years trying to understand?
+---
+layout: "reading"
+title: "What would I spend twenty years trying to understand?"
+series: "Essays"
+topic: "Changing my mind"
+position: 34
+---
 
 Q: If I had all the time, money, technical know-how and people required to build anything I wanted to, what problem would I spend the next 20 years trying to understand?
 
@@ -17,7 +23,3 @@ Would I have answered “comprehension” if somebody had asked me this question
 I doubt it.
 
 Probably a more interesting question to ask. What problem have you been working on for the last 20 years, unknowingly?
-
----
-
-[All essays](index.html)

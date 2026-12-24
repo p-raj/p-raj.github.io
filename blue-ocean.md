@@ -1,4 +1,12 @@
-# Thought: How New Industries/Markets Are Built
+---
+layout: "reading"
+title: "Blue ocean"
+series: "Earlier notes"
+topic: "Products and markets"
+position: 10
+---
+
+## Thought: How New Industries/Markets Are Built
 
 The question to ponder upon is: how did screen sharing between two users start? Who came up with the idea? Why were they able or unable to execute the idea then? What changed later when whole markets were built on the same idea, sometime later?
 

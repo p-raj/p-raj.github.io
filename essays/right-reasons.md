@@ -1,4 +1,10 @@
-# Right for the wrong reasons
+---
+layout: "reading"
+title: "Right for the wrong reasons"
+series: "Essays"
+topic: "Changing my mind"
+position: 30
+---
 
 If the prediction was right and the reasoning was wrong, how many marks do I get?
 
@@ -19,7 +25,3 @@ Write down what I expect to happen. Write down why. Then, somewhere in between, 
 Come back to it a year later. Cover the last line.
 
 How did I do?
-
----
-
-[All essays](index.html) · [Next](version-control.html)

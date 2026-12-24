@@ -1,4 +1,10 @@
-# When should I break my own framework?
+---
+layout: "reading"
+title: "When should I break my own framework?"
+series: "Essays"
+topic: "Building software"
+position: 29
+---
 
 The trouble with writing down a design principle is that somebody might follow it.
 
@@ -21,7 +27,3 @@ Required to do what?
 Send the document.
 
 To whom?
-
----
-
-[All essays](index.html) · [Next](right-reasons.html)

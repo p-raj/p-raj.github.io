@@ -1,4 +1,10 @@
-# Am I studying or am I postponing the work?
+---
+layout: "reading"
+title: "Am I studying or am I postponing the work?"
+series: "Essays"
+topic: "Learning by building"
+position: 6
+---
 
 How often have I gone back to studying when I should have gone back to the customer?
 
@@ -20,7 +26,3 @@ Yes.
 Would studying databases help me decide which of these products to build?
 
 Depends on the product. Which one am I studying for?
-
----
-
-[All essays](index.html) · [Next](half-life.html)

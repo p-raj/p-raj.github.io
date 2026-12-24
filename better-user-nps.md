@@ -1,4 +1,12 @@
-# User Feedback Collection
+---
+layout: "reading"
+title: "A better way to ask for feedback"
+series: "Earlier notes"
+topic: "Products and markets"
+position: 13
+---
+
+## User Feedback Collection
 
 - The "rate us" feature sucks; it's bad UX.
 - NPS (Net Promoter Score) collection bars on the top of the website suck; they're too far away from the user who is focused on their work.

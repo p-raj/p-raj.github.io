@@ -1,4 +1,12 @@
-# SaaS consolidation/>? What next?
+---
+layout: "reading"
+title: "SaaS consolidation"
+series: "Earlier notes"
+topic: "Software and interfaces"
+position: 6
+---
+
+## SaaS consolidation/>? What next?
 
 -   In house software
 -   Software tools

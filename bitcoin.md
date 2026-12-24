@@ -1,4 +1,12 @@
-# Thought: About Bitcoin
+---
+layout: "reading"
+title: "Bitcoin"
+series: "Earlier notes"
+topic: "Products and markets"
+position: 17
+---
+
+## Thought: About Bitcoin
 - Bitcoin is mined
 - Bitcoin's value is pegged to the "gold standard" of computation
 - Only 21 million bitcoins can be mined, just like gold

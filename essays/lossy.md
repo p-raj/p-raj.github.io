@@ -1,4 +1,10 @@
-# Every interface is a lossy compression algorithm
+---
+layout: "reading"
+title: "Every interface is a lossy compression algorithm"
+series: "Essays"
+topic: "What we can see"
+position: 8
+---
 
 Somewhere in a database there’s a lot of information about a cab.
 
@@ -17,7 +23,3 @@ A few seconds ago I couldn’t have cared less about the timestamp. Right now, o
 I find it amusing that we sit down at the time of designing the application and decide which information is primary, which is secondary, what goes into the details page, etc.
 
 The cab hasn’t moved an inch and my entire information hierarchy has changed.
-
----
-
-[All essays](index.html) · [Next](database.html)

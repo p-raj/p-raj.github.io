@@ -1,7 +1,14 @@
-# Zeitgeist
+---
+layout: "reading"
+title: "Zeitgeist"
+series: "Earlier notes"
+topic: "People and ideas"
+position: 42
+---
+
 #### Why the time is perfect for us to attempt to reach infinity
 
-# The Science
+## The Science
 #### Science demystifies art, art dies without enigma. Art always comes first, it takes Science forward.
 
 There are quite a few stages of brain and behavioral development in a human being, a few of the ones that I remember, vaguely, are these - 
@@ -23,12 +30,12 @@ Why are these years such crucial years? After this period, it becomes extremely 
 
 Ultimately, your PFCs neural pathways are extremely important, they control your perceptions, biases, reactions, emotions, they control the potential of what you could become.
 
-# The Mental Models
+## The Mental Models
 #### Mental models are how we understand the world, simplify complexity, see an opportunity, and how we reason.
 
 Human beings are riddled with biases, we have individual biases, then we have group biases; biases themselves are neither good, nor bad; but, knowing when we are getting influenced by which one of our biases is extremely important if you want to live an uncomplicated life (with a probability between 1 and 0).
 
-## A few mental models that are relevant to the discussion here - 
+## A few mental models that are relevant to the discussion here -
 ### The map is not the territory
 Whatever you think you know, about something that you have not developed from scratch, or thought about deeply, your knowledge would always be limited. Things change fast, what you know might not be relevant anymore. Always test your biases about knowing something.
 
@@ -59,7 +66,7 @@ The complex systems evolve from simple systems. Complex ideas evolve from simple
 ### Social Proof
 In a group, you do what the group does, however wrong or right the action might be. Mobs would kill innocents, burn busses, don’t raise questions, don’t rock the boat, don’t stand up to leave the meeting before anyone else (even when there is a fire in the room).
 
-# The fuck this has to do with the infinity?
+## The fuck this has to do with the infinity?
 #### Can I get my infinity now?
 > “How you do anything is how you do everything” -- Buddha (or someone)
   - Invest in building your knowledge base
@@ -83,7 +90,7 @@ In a group, you do what the group does, however wrong or right the action might 
 
 > “Our life is what our thoughts make it.”, Marcus Aurelius
 
-# Now, something controversial - 
+## Now, something controversial -
 #### Remember, not to become a modern-day slave
 You are getting paid for your skills, you are a one-man company in yourself
   - Question everything
@@ -100,7 +107,7 @@ You are getting paid for your skills, you are a one-man company in yourself
 
 > “There is no secret ingredient”, Kung Fu Panda (Po)
 
-# References
+## References
 
 #### A few ideas I have created by myself, others I have observed, and others I have read
   - https://en.wikipedia.org/wiki/Prefrontal_cortex
@@ -113,7 +120,7 @@ You are getting paid for your skills, you are a one-man company in yourself
   - https://science.sciencemag.org/content/360/6395/1311.7
   - https://www.goodreads.com/book/show/23692271-sapiens
 
-# Post Script
+## Post Script
 
 - Do, search and read about the behavioral and neurobiological development phases; I might have skipped a phase or two | Question everything
 - “Evolution” in simpler terms, is taking things forward by making new mistakes | Build your own mental models

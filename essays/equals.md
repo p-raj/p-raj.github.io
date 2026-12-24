@@ -1,4 +1,10 @@
-# Are we equal collaborators?
+---
+layout: "reading"
+title: "Are we equal collaborators?"
+series: "Essays"
+topic: "What a company knows"
+position: 25
+---
 
 The agent and I are equal collaborators. I decide when we release.
 
@@ -15,7 +21,3 @@ Which of the two did you replace?
 I have been thinking along the lines of “agents execute, humans validate.” There’s an inherent assumption here that the human is competent enough to validate the outcome.
 
 If I need an agent to help me understand the implications of a change made by another agent, what exactly am I validating?
-
----
-
-[All essays](index.html) · [Next](expensive.html)

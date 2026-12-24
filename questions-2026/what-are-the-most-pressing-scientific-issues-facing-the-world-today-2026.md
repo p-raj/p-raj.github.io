@@ -1,4 +1,11 @@
-# What are the most pressing scientific issues facing the world today? — 2026
+---
+layout: "reading"
+title: "What are the most pressing scientific issues facing the world today?"
+series: "Questions 2026"
+topic: "December 2026"
+position: 8
+day: 20
+---
 
 How often do we experiment with the way we organize experiments?
 
@@ -21,7 +28,3 @@ I would be very interested in funding experiments where the subject under invest
 *December 20, 2026 · [HN discussion](https://news.ycombinator.com/item?id=50976013)*
 
 *This is an attempt to answer the question with Astra’s help. I’m still figuring out which parts I agree with.*
-
----
-
-[Questions 2026](index.html) · [Next](whats-your-law-2026.html)

@@ -1,4 +1,13 @@
-# Being Good at Anything Works
+---
+layout: "reading"
+title: "Being good"
+series: "Earlier notes"
+topic: "People and ideas"
+position: 38
+thought: true
+---
+
+## Being Good at Anything Works
 
 If the thing you are good at was not needed, it would have been lost in evolution.
 

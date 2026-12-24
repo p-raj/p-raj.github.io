@@ -1,4 +1,10 @@
-# How much of my present would I trade for my future?
+---
+layout: "reading"
+title: "How much of my present would I trade for my future?"
+series: "Essays"
+topic: "Changing my mind"
+position: 33
+---
 
 “Find work that you would love to do, even for free.”
 
@@ -21,7 +27,3 @@ There’s one more assumption here. My future self would want to do exactly what
 How much of what I wanted to do 10 years ago am I still interested in doing?
 
 And how much of it am I still interested in because I have continued doing it for the last 10 years?
-
----
-
-[All essays](index.html) · [Next](twenty-years.html)

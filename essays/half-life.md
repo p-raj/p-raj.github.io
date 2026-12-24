@@ -1,4 +1,10 @@
-# The half-life of understanding
+---
+layout: "reading"
+title: "The half-life of understanding"
+series: "Essays"
+topic: "Learning by building"
+position: 7
+---
 
 The most dangerous form of ignorance is outdated knowledge.
 
@@ -20,7 +26,3 @@ Eg. I ask an agent to change the behavior of a feature. I go through the changes
 I understand both the changes individually.
 
 How do I go about identifying which of my earlier assumptions about the system I need to revisit?
-
----
-
-[All essays](index.html) · [Next](lossy.html)

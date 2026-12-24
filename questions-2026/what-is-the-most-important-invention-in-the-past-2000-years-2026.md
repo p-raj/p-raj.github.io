@@ -1,4 +1,11 @@
-# What is the most important invention in the past 2,000 years? — 2026
+---
+layout: "reading"
+title: "What is the most important invention in the past 2,000 years?"
+series: "Questions 2026"
+topic: "December 2026"
+position: 3
+day: 15
+---
 
 The general-purpose programmable computer.
 
@@ -23,7 +30,3 @@ What would be the impact of an improvement in my ability to comprehend the simul
 *December 15, 2026 · [HN discussion](https://news.ycombinator.com/item?id=50901285)*
 
 *This is an attempt to answer the question with Astra’s help. I’m still figuring out which parts I agree with.*
-
----
-
-[Questions 2026](index.html) · [Next](what-is-todays-most-important-unreported-story-2026.html)

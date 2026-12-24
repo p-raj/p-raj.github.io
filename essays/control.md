@@ -1,4 +1,10 @@
-# How much control should a user have?
+---
+layout: "reading"
+title: "How much control should a user have?"
+series: "Essays"
+topic: "Building software"
+position: 28
+---
 
 Thought: The product should be configurable by the end user, how it looks, how it works, the whole damn thing.
 
@@ -17,7 +23,3 @@ Why do I still need to go to a settings page and explain to the software what I 
 Project: Select a set of past transactions. Identify what’s common across the transactions. Let the user modify the identified rule and apply it to future transactions.
 
 What would be the equivalent of “format painter” for a process?
-
----
-
-[All essays](index.html) · [Next](framework.html)

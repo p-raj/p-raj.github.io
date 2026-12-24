@@ -1,6 +1,14 @@
+---
+layout: "reading"
+title: "Inevitable"
+series: "Earlier notes"
+topic: "Software and interfaces"
+position: 2
+---
+
 Trying to capture the future of the software?
 
-# Enterprise Tech - The Excel Paradox
+## Enterprise Tech - The Excel Paradox
 
 Enterprise software is peaking.
 
@@ -15,7 +23,7 @@ Excel started with data management, and its UX was keyboard-driven and consisten
 Innovating beyond Excel is the best bet for the software industry, but it's not happening fast enough.
 [Ref: Abstraction](https://p-raj.github.io/abstraction.html)
 
-# Consumer Tech: Tools that lower the entry barrier
+## Consumer Tech: Tools that lower the entry barrier
 
 Consumer technology is all about providing easier tools for users to build and share content. Audio and video have become incredibly popular due to their ability to:
 
@@ -37,7 +45,7 @@ The value in consumer tech lies in:
 In the consumer tech space, creativity is rewarded with attention and, subsequently, money.
 The passion economy has a long way to go.
 
-# Enterprise to Consumer interaction: Calendar Sync
+## Enterprise to Consumer interaction: Calendar Sync
 It’s all about the CALENDAR sync, or say TIME sync. If I have a business premise to visit, except for the malls, I have to sync the time.
 Ideas that can be built -
 - a social network over calendar 
@@ -55,7 +63,7 @@ consumers expect apple like experience on every platform, things working, but co
 
 Here's the cleaned-up version of your article with improved grammar and clarity:
 
-# The Evolution of Software: From Outlier Interest to Thought-Provoking Tool
+## The Evolution of Software: From Outlier Interest to Thought-Provoking Tool
 
 Software, like all great things, started with outliers who were interested in exploring its possibilities.
 
@@ -69,7 +77,7 @@ In the future, software could become the tool of the rebellious and the artists,
 > And that’s what a computer is to me. What a computer is to me is it’s the most remarkable tool that we’ve ever come up with, and it’s the equivalent of a bicycle for our minds.
 
 ====
-# Thoughts on Software
+## Thoughts on Software
 
 - There are fundamentally two types of software:
   1. Standalone software, used by one person to create information

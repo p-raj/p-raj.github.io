@@ -1,4 +1,12 @@
-# Project: Segment.io for X
+---
+layout: "reading"
+title: "What goes around comes around"
+series: "Earlier notes"
+topic: "Software and interfaces"
+position: 8
+---
+
+## Project: Segment.io for X
 - eg: user feedback collection & NPS --> plugin once, enable or disable the integration from the service console
 - eg: email-sending service providers, mailchimp etc
 
@@ -10,7 +18,7 @@ users can switch over the SaaS product, if the requirement changes
 
 ----
 
-# Project: Inverse of Segment.io for X | Datadog for X
+## Project: Inverse of Segment.io for X | Datadog for X
 with the underlying SaaS sofware, enable a common integration, get and extended functionality for the underlying SaaS.
 - copy the functionality across from the competing SaaS apps
 - SaaS is functionality + Data

@@ -1,4 +1,10 @@
-# Who pays for your notification?
+---
+layout: "reading"
+title: "Who pays for your notification?"
+series: "Essays"
+topic: "Time and attention"
+position: 14
+---
 
 I have a question for one of the 50 people in a group. Unfortunately, I don’t know which one.
 
@@ -13,7 +19,3 @@ Now, from the company’s perspective, it might still make sense to post it in t
 What I find interesting is that I get to make this calculation on behalf of 49 other people.
 
 I know, down to the last second, how much time I saved. I had to make up the 15 seconds for everybody else.
-
----
-
-[All essays](index.html) · [Next](knowing.html)

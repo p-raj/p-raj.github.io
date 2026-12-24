@@ -1,4 +1,10 @@
-# When does an abstraction get in the way?
+---
+layout: "reading"
+title: "When does an abstraction get in the way?"
+series: "Essays"
+topic: "What we can see"
+position: 12
+---
 
 I have a problem with abstraction. I also have a framework for practically everything.
 
@@ -15,7 +21,3 @@ I find this feature of databases very interesting. The database has a language t
 What would be the equivalent of EXPLAIN for a framework? For a business?
 
 If I could go as deep into the underlying system as my understanding of the system permits, would I still have a problem with abstraction?
-
----
-
-[All essays](index.html) · [Next](measure.html)

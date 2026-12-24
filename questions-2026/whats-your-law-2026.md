@@ -1,4 +1,11 @@
-# What's your law? — 2026
+---
+layout: "reading"
+title: "What's your law?"
+series: "Questions 2026"
+topic: "December 2026"
+position: 9
+day: 21
+---
 
 The cost of producing a solution can approach zero while the cost of solving the problem remains unchanged.
 
@@ -21,7 +28,3 @@ Every sufficiently established workaround eventually comes to be treated as a re
 *December 21, 2026 · [HN discussion](https://news.ycombinator.com/item?id=50988927)*
 
 *This is an attempt to answer the question with Astra’s help. I’m still figuring out which parts I agree with.*
-
----
-
-[Questions 2026](index.html) · [Next](what-do-you-believe-is-true-even-though-you-cannot-prove-it-2026.html)

@@ -1,8 +1,16 @@
+---
+layout: "reading"
+title: "Problems and solutions"
+series: "Earlier notes"
+topic: "Products and markets"
+position: 12
+---
+
 There are multiple ways to contribute to a product; every good product solves a problem, what’s important here is the problem, and not the solution.
 
-For the solution, only constant is change; for the problem, the problem never changes, just takes a new form. 
+For the solution, only constant is change; for the problem, the problem never changes, just takes a new form.
 
-Identifying a problem is far more important than the solution built. Problem has an attribute of being neutral. 
+Identifying a problem is far more important than the solution built. Problem has an attribute of being neutral.
 
 Problem is not biased towards anyone, or anything. Problem is free for anyone to choose to work on it. 
 

@@ -1,4 +1,10 @@
-# Thought: Conservation of complexity
+---
+layout: "reading"
+title: "Conservation of complexity"
+series: "Essays"
+topic: "What a company knows"
+position: 24
+---
 
 One man’s simplicity is another man’s complexity.
 
@@ -17,7 +23,3 @@ Say we do away with the approval. Have we eliminated the complexity?
 What was the approval supposed to prevent? Who is responsible now if it happens?
 
 I am yet to figure out what all constitutes the system, to be able to make any statement about the conservation of complexity.
-
----
-
-[All essays](index.html) · [Next](equals.html)

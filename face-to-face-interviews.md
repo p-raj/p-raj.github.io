@@ -1,7 +1,15 @@
+---
+layout: "reading"
+title: "Face-to-face interviews"
+series: "Earlier notes"
+topic: "Work and communication"
+position: 26
+---
+
 Why is it that people still prefer to meet face-to-face for the interviews, than a skype call or a phone call?
 
-One of the reason I feel is that - the process interview has a lot of friction built into it. 
-An interviewer has to take a pause from their work and then - 
+One of the reason I feel is that - the process interview has a lot of friction built into it.
+An interviewer has to take a pause from their work and then -
 - open the mail/ calendar invite
 - download the CV
 - add interviewee to contacts (on some software - skype, mobile keypad)

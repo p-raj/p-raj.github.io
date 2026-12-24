@@ -1,4 +1,10 @@
-# How much communication does trust require?
+---
+layout: "reading"
+title: "How much communication does trust require?"
+series: "Essays"
+topic: "Time and attention"
+position: 16
+---
 
 How often do we interrupt somebody’s work to find out if he’s working?
 
@@ -15,7 +21,3 @@ Now, say, on an earlier occasion you did get in touch with me, well in advance, 
 What are the chances of you getting in touch with me the next time you foresee a delay?
 
 I have, in a way, increased the cost of communicating with me. To offset the anxiety caused by the lack of communication, I would now have to introduce a daily stand-up.
-
----
-
-[All essays](index.html) · [Next](attention-budget.html)

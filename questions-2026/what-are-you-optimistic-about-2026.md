@@ -1,4 +1,11 @@
-# What are you optimistic about? — 2026
+---
+layout: "reading"
+title: "What are you optimistic about?"
+series: "Questions 2026"
+topic: "December 2026"
+position: 1
+day: 13
+---
 
 The individual is becoming an institution.
 
@@ -21,7 +28,3 @@ I am optimistic about the possibility of an individual running his own little la
 *December 13, 2026 · [HN discussion](https://news.ycombinator.com/item?id=50872798)*
 
 *This is an attempt to answer the question with Astra’s help. I’m still figuring out which parts I agree with.*
-
----
-
-[Questions 2026](index.html) · [Next](what-questions-are-you-asking-yourself-2026.html)

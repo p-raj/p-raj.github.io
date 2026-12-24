@@ -1,4 +1,11 @@
-# Project: Intellectual version control
+---
+layout: "reading"
+title: "Intellectual version control"
+series: "Essays"
+topic: "Changing my mind"
+position: 31
+alongside: ["/capture-me.html", "/essays/right-reasons.html", "/i-me-who.html"]
+---
 
 I have opinions I don’t remember forming.
 
@@ -24,7 +31,3 @@ A few additions.
 What if I have the exact same answer to a question I was asked 10 years ago, for entirely different reasons?
 
 What would a diff of the two answers look like?
-
----
-
-[All essays](index.html) · [Next](curiosity.html)
