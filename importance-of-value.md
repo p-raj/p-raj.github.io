@@ -6,12 +6,10 @@ topic: "Products and markets"
 position: 11
 ---
 
-importance of value
+Without a clear value proposition, you’ll have a tough time answering two simple questions.
 
-without a clear value proposition, you will never be able to answer simple question, what do you do, for whom do you do it for (your customers)!
+What do you do? Who do you do it for?
 
-what you create, must be clear, concise.
+Be clear and concise about what you’re creating. What problem does it solve?
 
-it must be solving some problem
-
-be very active, listen, realize, feel yourself doing the job, feel the pain, solve the pain. Solve enough pains.
+Listen. Imagine yourself doing the job. Feel the pain. Solve it. Solve enough of those pains.

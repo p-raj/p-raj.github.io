@@ -8,11 +8,11 @@ position: 10
 
 ## Thought: How New Industries/Markets Are Built
 
-The question to ponder upon is: how did screen sharing between two users start? Who came up with the idea? Why were they able or unable to execute the idea then? What changed later when whole markets were built on the same idea, sometime later?
+How did screen sharing between two users start? Who came up with the idea? Why were they able or unable to execute the idea then? What changed between then and the time entire markets were built around the same idea?
 
 ## Enabling IT Support
 
-Enabling IT support is a new industry. The general idea is to outsource non-core work, which has been good since the industrial age for knowledge workers. The question is: would this trend continue, or would it change? What's the problem with outsourcing? It's got an agenda of its own and might not think about what's best for the outsourcing company.
+Enabling IT support is a new industry. The general idea is to outsource non-core work, which has been good since the industrial age for knowledge workers. The question is: would this trend continue, or would it change? What's the problem with outsourcing? The company you outsource the work to has an agenda of its own. It might not have your best interests at heart.
 
 ## Internet
 
@@ -28,7 +28,7 @@ Desktop computers are a new industry that helped enable a whole lot of industrie
 
 ## Distribution
 
-Railroads enabled the distribution of physical goods, while the internet enabled the distribution of intellectual goods. The gap between the speed of distribution presents an opportunity. Does this opportunity mean a new business or a new industry?
+Railroads enabled the distribution of physical goods, while the internet enabled the distribution of intellectual goods. A gap in the speed of distribution presents an opportunity. Does this opportunity mean a new business or a new industry?
 
 ## Too Big to Fail
 
@@ -44,6 +44,8 @@ Vertical solutions would probably lead to the next generation of markets - the s
 
 ## Speed of Thought
 
-Working at the speed of thought can be one of the parameters to identify the possibility for a company to eventually stumble upon a new market-defining opportunity. For example, writing a letter and sending it with a rider evolved into writing a letter and emailing it on the internet, creating a new industry.
+How close can we get to working at the speed of thought? This could be one way to identify a company likely to stumble upon a new market.
+
+Write a letter → send it with a rider. Write a letter → email it. New industry.
 
 What else could lead to the creation of new industries and markets?

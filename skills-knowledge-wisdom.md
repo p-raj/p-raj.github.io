@@ -7,6 +7,6 @@ position: 40
 thought: true
 ---
 
-doing things take skills, doing them right takes knowledge, not doing them takes wisdom
+Doing things takes skill, doing them right takes knowledge, knowing when to leave them undone takes wisdom.
 
-Poor wishes, rich buys, wise chooses
+The poor wish, the rich buy, the wise choose.

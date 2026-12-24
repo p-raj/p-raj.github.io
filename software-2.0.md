@@ -8,7 +8,7 @@ position: 4
 
 ## Software 2.0: Data -> Information
 
-- Use automation to execute repeat tasks faster
+- Use automation to execute repetitive tasks faster
 	- AI, ML, DL
 	- Usage patterns & personalization
 - Collaboration & Real Time
@@ -25,20 +25,20 @@ position: 4
 - Ideas around the world:
 	- IDEA: Write the test cases and let AI figure out the code to pass the tests.
 	- KARPATHY: Labelers are the new programmers; they make AI behave in the real world.
-	- A16Z: Software needs to shift from input + rules focused to intent focused, where the programmers would tweak the output to the desired format and the code would adapt itself to process the input in a new way. Example: football positions and game, output would be player positions, and a sequence of positions would constitute a play; the coach would then tweak the outputs and AI would adjust weights.
-	- A16Z: One expert trains the AI, and a lot of followers are now helped by the AI to achieve the same goals or even improve on the goals. Example: a car mechanic fixing a problem is then transmitted to everyone fixing the car.
-	- IDEA: Terminal for web users. Terminal was the first thing when OS was built, and apps relied on the OS terminal to call and serve the app on user demand. Productivity was a single interface to communicate with all the apps and integrate the apps with the desired data, from one app to another.
+	- A16Z: Software needs to shift from inputs and rules to intent. The programmer tweaks the output and the code adapts how it processes future inputs. Eg. track the positions of players in a football game. A sequence of positions constitutes a play. The coach tweaks the output and the AI adjusts the weights.
+	- A16Z: One expert trains the AI, and a lot of followers are now helped by the AI to achieve the same goals or even improve on the goals. Example: a mechanic figures out how to fix a problem. How do we pass that knowledge on to everybody else working on the same problem?
+	- IDEA: Terminal for web users. Think of the terminal in an operating system. One interface to talk to all the apps, execute commands and move data from one app to another. That was productivity.
 	- IDEA: A picture is worth a thousand words. If the app can represent words with a picture, ex: if an engineering lead tries to communicate a flow diagram with words -> build a picture.
-	- IDEA: Someone has read the document and to what length; who has read what in your mail?
-	- IDEA: Ticket system integration (general app integration) with the terminal, where you can delete data from your mail to put in the app.
+	- IDEA: Has somebody read the document? How far did they get? Who’s read what in your mail?
+	- IDEA: Ticket system integration (general app integration) with the terminal, where you can move data from your mail into the app.
 	- IDEA: Grow with the startup. Processes are integrated into the mail client, and the process can be changed as the organization size changes: ex: code review in the app, ex: inventory management and request in the app.
-	- IDEA: Automated folders for the mails, save a copy of the mail options to the people with whom you have shared the mail.
+	- IDEA: Automated mail folders. Give the people you’ve shared an email with the option to save a copy.
 	- IDEA: VR gives you infinite surface area for the app.
 	- IDEA: The internet was built to communicate the written word; historically, it's all about communicating the written word. Writing is permanent; it's a form of a bond shared and saved. Speech is fast, writing is slow - balance between fast and slow.
 	- IDEA: Time is short and would keep on getting shorter -> focus on your primary work is more important than communication -> communication should be summarized for the receiver.
 	- IDEA: V3 for Microsoft/Google app stores
 
-===========================
+---
 
 ## SOFTWARE 2.0
 
@@ -47,11 +47,11 @@ position: 4
 - Protocols evolve into just one - HTTP
 - Quantum computing
 
-===========================
+---
 
-### Q? WHY DOES DECENTRALIZATION MATTER?
+### Q: Why does decentralization matter?
 
-===========================
+---
 
 ## Interesting
 

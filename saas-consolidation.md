@@ -6,54 +6,55 @@ topic: "Software and interfaces"
 position: 6
 ---
 
-## SaaS consolidation/>? What next?
+## SaaS consolidation. What next?
 
--   In house software
--   Software tools
--   Productivity tools
+- In-house software
+- Software tools
+- Productivity tools
 
 ## Interface unification
--   Via service Integration
--   Or
--   New interface altogether
+
+Via integration of services? Or a new interface altogether?
 
 ## Specialization?
--   Data merging for bio is going to be something
 
-  
-## Idea
-MicroSaaS platform. Built on google sheets. 
-Rise of open source first platforms would enable the rise of 
--   stronger IT teams - integration focused 
--   Paid open source developers 
--   Rise of Design studios
--   Rise ff data scientists 
+Merging data for biology is going to be something.
 
 ## Idea
 
-A common user interface for all the services, these would be template based (customizable in the future), when one integrates a service in their workflow or user interface, the integration merges seamlessly on the User Interface. 
-There would be a lot of assumptions behind the integrations - highly opinionated ! 
+A micro-SaaS platform built on Google Sheets.
 
-? This looks like a V3 all over again.
+What would the rise of open-source-first platforms enable?
 
-Problems with integrating the services today - disparate data sources, API based integration, needs IT to be involved, happens behind the scene. Need to identify what data to send where, remove the duplication of the data, build the 2 way communication between the data sources.
+- Stronger IT teams focused on integration
+- Paid open-source developers
+- More design studios
+- More data scientists
 
-A lot of startups are now trying to build stacks (email, doc, messaging, project management) all in one place - 
+## A common interface for all the services
 
-Benefits
--   single UI and a great experience
--   good place to start with, but not a good place to remain as the company grows the requirements grows and the customers would move onto the vertical platforms
+Template-based to begin with, customizable in the future. When you integrate a service into your workflow, it should fit seamlessly into the UI you’re already using.
 
-Drawbacks
--   lacks the advanced features of the big vertical platform
--   since the company wants to be a jack of all trades, there isn't a focus on a single module or feature, that means delay in upgrading the company's workflow
--   the startups that are not focussed lack the basic agility expected out of a startup. it would always be harder for the startups to scale the team to build the feature set required by your workflow
+There would be a lot of assumptions behind these integrations. Highly opinionated!
 
-Every company is destined to be specialized-vertical first --> horizontal second --> bound to be shredded to specialized again
+Is this V3 all over again?
 
-## Idea
-Microservices & FaaS: SAAS subscription
-Like Class Pass, you pay for the features you want to use and not the product as a whole. 
-- eg - 1 yoga class from 1 app another yoga class for another app. pay just once, subscription will be automatically managed for all the apps in a particular category
-- Example 2- HR SaaS subscription
-we can choose your favorite features from separate apps pay once and use them seamlessly
+Problems with integrating services today — disparate data sources, API-based integrations, IT has to get involved, everything happens behind the scenes. Need to identify what data to send where, remove duplicates and get the data sources talking to each other both ways.
+
+A lot of startups are trying to put email, docs, messaging and project management in one place.
+
+A single UI, a great experience. A good place to start. How long would you stay there?
+
+As the company grows, so do its requirements. Customers start moving to vertical platforms.
+
+- The bundle lacks the advanced features of the big vertical platforms.
+- When you want to be a jack of all trades, no single module gets your full attention. The customer has to wait for an upgrade to their workflow.
+- A startup spread that thin loses the very agility one expects of a startup. It’s harder to grow the team fast enough to build all the features your workflow requires.
+
+Every company seems destined to start out specialized, go horizontal and eventually get torn apart by specialists again.
+
+## Microservices and FaaS under one SaaS subscription
+
+Think ClassPass. One yoga class from one app, another from another app. Pay once. Let somebody else manage the subscriptions across all the apps in that category.
+
+Eg. an HR SaaS subscription. Pick your favorite features from separate apps, pay once and use them together.

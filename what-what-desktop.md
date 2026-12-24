@@ -6,119 +6,91 @@ topic: "Work and communication"
 position: 21
 ---
 
-## Bad Ideas
+## Bad ideas
 
-You need bad ideas as much as you need the good ideas from your discussion with the team.
+You need bad ideas from your team as much as you need good ones.
 
-I used to despise the people coming up with shitty ideas, ideas that clearly did not align with the goal or even are within the boundaries of the discussion.
+I used to despise people who came up with shitty ideas, the ones that clearly didn’t fit the goal or even fall within the bounds of the discussion.
 
-I have now realized is that every bad idea helps you and your team build a good idea into a great idea, bad ideas nudges your good idea in a proper direction. 
+I’ve come to realize that every bad idea can help you and your team turn a good idea into a great one. Bad ideas nudge the good ones in the right direction. They also tell you where people in the room have different understandings of the agenda.
 
-Bad ideas help you understand the understanding gap your team has 
+Another benefit of listening to bad ideas is that people open up and share their wildest ones.
 
-Another benefit of listening to the bad ideas is that people open up and share their wildest ideas. 
+A bad idea in one context could be a great idea in another. Keeping an open mind matters more than labeling ideas good or bad.
 
-A bad idea is only bad in one context, it could be a great idea in some other context. Keeping mind open to ideas is more important than labeling those bad and good.
+## When to communicate
 
-================
+Communication costs a lot, both in time and in the errors we introduce along the way.
 
-## When to communicate?
-The cost of communication is quite high, in terms of time and error. 
+While we’re making a decision, there should be plenty of discussion. Once we’ve made the decision and delegated the tasks, ideally we won’t need to talk again unless the decision needs to change.
 
-While reaching a decision there should be a lot of communication and a lot of discussion. 
+There’s a catch. While everyone is busy doing the work (and nobody is talking), the person coordinating it all gets more and more anxious. At some point, they need a quick health check to know everything’s all right.
 
-Once a certain decision has been made and the tasks have been delegated, ideally there should be no more need of communication, unless the decision needs to be changed.
+Anxiety threshold vs. time spent communicating.
 
-While all the parties are busy executing their tasks (and not communicating) the central coordinator's level of anxiety would be increasing, to offset the anxiety there is need for communication, just a health check that everything is alright. 
+## A history of successful outcomes
 
-Balance between - Anxiety-threshold v/s communication-time.
+One dedicated industry → merging two industries → merging three industries. Like organisms, industries will grow more complex over time.
 
-================
+## Starting from scratch
 
-## History of successful outcomes:
-Single Dedicated Industry => Merging 2 Industries => Merging 3 Industries. Just like an organism, the industries are going to get more complex over time.
+Think of the great chemists, physicists and mathematicians whose theories we’re only now able to test. We look back and call them geniuses who saw the future.
 
-================
+They started entire fields with what they had. They made assumptions where there were none, proved what they could and left the rest as theories. Once the technology caught up, we could prove them right or wrong.
 
-## Starting from the scratch
+The common thread is knowing a subject from the beginning. Starting from scratch. Whatever the subject, you do the best you can with what you have and imagine what it could become. What future could it create?
 
-the greatest Chemist, physicist, mathematicians, of whom theories (without proof) are validated today and are deemed as genius who lived a long time ago and saw the future. 
+Geniuses work things out from scratch.
 
-Those people started the field, with what they had, started from scratch, built assumption when there were none. They proved things that they could, and the things they could not, they theorized, for once the technology is there, those theories might get proven (right or wrong). 
+Where am I going with this? We have the same opportunity. We should make a habit of thinking things through from the beginning. (I’m not saying we should write React. But if we use it, we should understand the “why” and the theory behind it. We can focus on what we have to build. Einstein was a physicist. He knew how to use tools from other fields without having to specialize in all of them.)
 
-The common theme here is - knowing things since the beginning, starting from scratch. 
+Think back to your own experience. Does the theory hold? Did anything you built from scratch, big or small, leave you with a vision of the future?
 
-Subject doesn't matter, what matters is that you do the best you can with what you have, and have a great plan for how this could be in future, what future it could create. 
-the geniuses work to develop from scratch. 
+## Desktop ideas
 
-Where I am going with the theory, we have the same opportunity. 
+1. Turn pen-and-paper mockups into code. A startup? A product?
+2. Turn hand-drawn diagrams into UML diagrams. See [Mermaid](https://github.com/knsv/mermaid).
+3. Improve PDF-to-ebook conversion.
+4. Build a UI that changes with the user. Think TCL. Detect issues and patterns in user behavior, then offer quick links to the relevant pages.
+5. Detect logos. Which company? What kind of logo? A car brand, a university? Generate hashtags, recognize combinations of logos and punch lines, build a market map maker for CB Insights. Logos abstract away complex details and represent everything with a symbol. Brands, values, emotional appeal.
+6. Classify movies. Good or bad, rating, genre (horror, etc.).
+7. Detect and remove photobombers.
+8. Build a function-as-a-service marketplace where people can list, build and deploy services. Add AI to build apps automatically.
+9. Generate Metallica songs. Text-to-speech, voice, lyrics, instruments and rhythm.
+10. How can we recapture lost sleep?
+11. How can we capture dreams?
+12. How can we transfer experience through words?
+13. Exchange weights between neural network architectures. An offline-trained CNN → an online feedforward network (FFN).
+14. Fix videos (Udacity). Spoken words ↔ transcript. Edit the transcript to regenerate the video.
 
-We should think everything from the beginning (not saying to write react, but if we are using it we should know the "why" and the theory behind it. 
+## Karma
 
-We should only focus on what we have to build, Einstein was a physicist and not a biologist or mathematician, but he used those tools and knew them)
+Karma is your positive influence on the world, on friends, enemies and strangers alike.
 
-Think from your past experiences, any small/big idea built up from scratch would have left you with a vision of the future.
+You have a responsibility to balance your good karma with your bad karma. As you act, be mindful of the influence you’ll have, the good you’ll bring and the bad you’ll bring. Then let go of those feelings and keep going.
 
-================
+Karma Man, a new comic book series?
 
-## Desktop Ideas
+## Somewhere between Google and DuckDuckGo
 
-1. Pen and paper mockups to code (a startup) (a product)
-1. Pen-paper diagrams to UML diagrams (https://github.com/knsv/mermaid)
-2. better pdf to ebook conversion
-3. UI that changes according to user - reference TCL - quick links to the pages by detecting issues and user behaviour
-4. Logo detection -
--- which company?
--- company type - car logo, uni logo, etc
--- logo hashtags
--- logo and punch line combination marks
--- Logo market map maker for CB insights
-logos abstract out the complex details to represent everything with just a symbol. logos represent brands, brand values, they have an emotional appeal.
-5. Movie Classification -
-  - good, bad, rating
-  - genere, horror, 
-6. Photo-bombing detection and removal
-7. Function as a service marketplace, list, build, deploy services (+AI to auto-build apps)
-8. Generate Metallica Songs
-	-> Text to Speech + Voice
-	-> Text Lyrics
-	-> Instruments
-	-> Rhythm of the song
-9. How can we re-capture the lost sleep?
-10. how can we capture dreams?
-11. how can we transfer experience with the words?
-12. inter neural network architecture weights exchange. (offline) CNN trained to -> (online) FFN (feed fwd)
-13. Fix the Videos (udacity) <-> 
-what you have spoken <=> transcript ! modify transcript to regenerate the videos
+I only care about keeping a few things private, and DuckDuckGo takes privacy to the extreme. There needs to be something in between.
 
-## Thoughts -
+## VR, AI, crypto and the future of society
 
-Karma - your positive influence on the world, friends, enemies, strangers alike. 
+AI will start by automating what a human can think through in a second. Eventually, it’ll automate what a human can think through in a lifetime.
 
-You have a responsibility to balance out your good karma with your bad karma.
-While performing your karma, always be mindful about the influence, the good it will bring, the bad it will bring and then just let go of the feelings and keep performing. 
+That means job losses for most people.
 
-? Karma man, a new comic book series. 
+Machines optimize outcomes. Eventually, they’ll give us a world free of chaos. A monotonous life.
 
-==================
+People will go looking for another world. That’ll be VR. The more computing power you have, the better your life in virtual reality will be.
 
-## Thoughts -
-There needs to be sometime between Google and duck duck go, I only care about a few private things and duck duck go takes privacy to the extreme
+More computing power, cheaper computing. With it come AI and currency. Bitcoin is the currency of the future.
 
-==================
+Welcome, everyone, to the simulator.
 
-## Thoughts
-- VR, AI, Crypto and the future of the society.
-- With AI infiltrating the work, initially starting to automate with what the human can think in a second, to what a human can think in a life time. 
-	- This means job loss, for most of the people.
-- Machines optimize the outcome, and eventually would provide a chaos free environment, that means monotonous life. 
-- People have to look for another world, and that would be the VR.
-- The higher the computation power you have, better life you would lead in the virtual reality. 
-- Higher computation, cheaper computation, and with that comes the AI and currency. 
-- Bitcoin is the currency of the future. 
-- Welcome, everyone to the simulator.
+## Who owns the ratings?
 
-==================
+Data that can influence user behavior, like restaurant ratings, shouldn’t belong to a company. It should be open and honest.
 
-## Thoughts
-data that can govern the user behaviour, such as restaurant ratings and all should not come under a company, it should be open and honest data. blockchain based zomato ratings.
+Blockchain-based Zomato ratings?

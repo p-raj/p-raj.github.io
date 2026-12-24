@@ -6,17 +6,20 @@ topic: "Software and interfaces"
 position: 7
 ---
 
-## ORM like unifying-framework for every component of the tech-stack
+## An ORM-like interface for every component of the tech stack
 
--   Are uniform layer over all the clouds which provide the best of the best of the services.
--   for example if you need a queue service use Kaka and it would work similar to how you will use the SQS
-	-   https://aiven.io/pricing
+A uniform layer across clouds, allowing one to pick the best service for each job.
 
-I don't remember what I was thinking at the time.
+Eg. if you need a queue, use Kafka the way you’d use SQS.
 
-The idea was around providing a uniform interface over all the open source services, such that the services could act like a drop-in replacement of the cloud services. 
+[Aiven pricing](https://aiven.io/pricing)
 
-Eg: If the customers are using SQS, and they want to migrate to managed or self-hosted kafka, then all they need to do is change the adapter.
+I don’t remember what I was thinking at the time.
+
+The idea was to provide a common interface for open-source services so they could act as drop-in replacements for cloud services.
+
+Eg. if you’re using SQS and want to move to managed or self-hosted Kafka, all you’d need to do is change the adapter.
 
 ## De-cloud
-Cloud had it's moment. It's time to go back to bare-metal providers. Cheap access to hardware that can run software clusters.
+
+The cloud had its moment. It’s time to go back to bare-metal providers. Cheap access to hardware that can run software clusters.

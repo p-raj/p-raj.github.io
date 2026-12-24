@@ -7,4 +7,4 @@ position: 34
 thought: true
 ---
 
-happiness for others, pains for self, feels more intensive than it really is.
+Happiness for others, pain for oneself. Both feel more intense than they really are.

@@ -7,6 +7,8 @@ position: 30
 thought: true
 ---
 
-My biases are what makes me
-My experiences are what builds my biases
-If i forego all my biases, who would i find?
+My biases make me who I am.
+
+My experiences shape my biases.
+
+If I let go of all my biases, who would I find?

@@ -6,28 +6,27 @@ topic: "Work and communication"
 position: 26
 ---
 
-Why is it that people still prefer to meet face-to-face for the interviews, than a skype call or a phone call?
+Why do people still prefer to meet face-to-face for an interview when they can get on a Skype call or a phone call?
 
-One of the reason I feel is that - the process interview has a lot of friction built into it.
-An interviewer has to take a pause from their work and then -
-- open the mail/ calendar invite
-- download the CV
-- add interviewee to contacts (on some software - skype, mobile keypad)
-- start the call
-An interviewee has to take a pause from their work and then - 
-- setup the meeting tool
-- wait for the call and pick up
+One of the reasons, I feel, is the amount of friction built into the process.
 
-The online meetings are 
-- agenda driven, 
-- to the point, 
-- everyone's focus is on getting off the call ASAP, 
-- most of the energy is spent in getting the idea across
+An interviewer has to take a break from work and then
 
-Whereas, the face to face meetings are about getting to know the other person.
-I am an introvert, still, getting to to know about random strangers is fun (sometimes).
-- How can this feeling of fun be introduced to the online meetings? 
-- How can the online interviews be made more humane? 
-- How can we reduce the friction of online meetings?
+- Open the email or calendar invite
+- Download the CV
+- Add the interviewee to their Skype contacts or dial their number
+- Start the call
 
-It's pretty clear with the adoption of remote work-culture that we need to address this problem ASAP.
+The interviewee has to take a break from work as well, set up the meeting tool and wait for the call.
+
+Online meetings are agenda-driven, to the point. Everyone’s focused on getting off the call ASAP. Most of the energy is spent getting the idea across.
+
+Face-to-face meetings are about getting to know the other person.
+
+I am an introvert. Still, getting to know random strangers is fun (sometimes).
+
+- How do we introduce this element of fun into online meetings?
+- How do we make online interviews more humane?
+- How do we reduce the friction of online meetings?
+
+With the adoption of remote work, it’s pretty clear we need to address this problem ASAP.

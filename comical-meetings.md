@@ -6,38 +6,38 @@ topic: "Work and communication"
 position: 22
 ---
 
-      
-## Minutes of Meeting as a comic strip
--   your life in a comic book. illustrations of the discussions, facial expressions (random), background noises as text
--   meeting room discussions as a comic book strip
-	-   [https://techcrunch.com/2020/09/15/google-launches-new-ai-powered-meeting-room-hardware/](https://techcrunch.com/2020/09/15/google-launches-new-ai-powered-meeting-room-hardware/)
-		-   [https://toonify.justinpinkney.com/](https://toonify.justinpinkney.com/)
+Your life in a comic book. Illustrations of the discussions, facial expressions (random), background noises as text.
 
-## Project: Modern Day MoM app
--   reduce the friction of note taking
--   text to speech
--   Primary focus - execution with the keyboard
-	-   terminal is faster than the UI, UI changes the page, changes the context, whereas, in terminal the UI does not change, and the actions can be executed quickly
-### Problems
-- single note-taker
+Eg. a meeting room discussion as a comic strip.
 
-### Solution: shared page, take the notes collaboratively
--   multiple note-takers
--   confusion while merging the notes
--   wasted duplicate efforts
--   no immediate way of sharing and extending the notes
--   Speech to text
--   build points and agendas
--   build discussion threads
--   build decisions and todos
--   record of people agreeing and disagreeing on any agenda
--   record multiple solutions proposed to the problem
--   search old agendas and tasks - help build the timeline of a discussed issues
--   multiple 2-way integrations with other data sources, to keep the MoM agenda upto date
--   automatically tag the issues
--   connect the agendas according to the content categorization
--   build a knowledge-base
--   integration with onboarding services, to help newcomers onboard faster
+- [https://techcrunch.com/2020/09/15/google-launches-new-ai-powered-meeting-room-hardware/](https://techcrunch.com/2020/09/15/google-launches-new-ai-powered-meeting-room-hardware/)
+- [https://toonify.justinpinkney.com/](https://toonify.justinpinkney.com/)
 
+## Project: A modern-day MoM app
 
-## Q: How to make notes taking interesting?
+How do we reduce the friction of taking notes?
+
+- Text-to-speech
+- Primary focus on the keyboard. The terminal is faster than the UI. The UI changes the page, changes the context. In a terminal the interface stays put and the actions can be executed quickly.
+
+### Who takes the notes?
+
+A single note-taker.
+
+Solution? A shared page. Let everybody take notes.
+
+Now we have multiple note-takers, confusion while merging the notes, duplication of effort and no immediate way of sharing and extending the notes.
+
+### What else could we do?
+
+- Speech-to-text
+- Build agendas and discussion threads around individual points.
+- Record decisions and to-dos.
+- Record who agreed or disagreed on a particular agenda item.
+- Keep track of the various solutions proposed for the same problem.
+- Search old agendas and tasks to build a timeline of an issue.
+- Keep the agenda up to date with two-way integrations with other data sources.
+- Automatically tag issues and connect related agendas.
+- Build a knowledge base and integrate it with onboarding services to help newcomers get up to speed.
+
+Q: How do we make taking notes interesting?

@@ -6,32 +6,32 @@ topic: "Software and interfaces"
 position: 5
 ---
 
-## Thought: Technological Shifts
+Do we need a backend to handle the data?
 
-Do we need a software backend to handle the data?
+What happens if the company runs out of money and a handful of people are still using its software?
 
-What if the companies run out of money?
-	Software built by the company is still used by a small number of people 
+If there were no hosting costs, customers could keep using and extending the software forever.
 
-If there were no hosting costs to a software, the software could be used and extended by the customers forever.
+Data ownership, storage and transfer come up in practically every software sale.
 
-Data ownership, data store, data transfer is still the most talked about topic in any software sell
-
-If backend were to be used only to integrate and share the data, while keeping a hold on your owned data and software, it would fundamentally change how the software is developed right now. 
+What if the backend were used only to integrate and share data, while you retained control of your data and the software? It would fundamentally change how we build software today.
 
 ## Return of desktop computing
-- tabs, iPhone have a local storage and compute power
-- data on a saas vendor is never safe
 
-Q: why did web software replace the desktop software?
-My thinking 
-- Web enabled the businesses to build, distribute the software faster
-- Web enabled the businesses to reach directly to and connect directly with the customers 
-- Forced businesses to come online, at least have an interface for the customer to reach out
-- Didn’t need the customers to install software
-- Provided equal opportunity to smaller players to compete by offering a better software 
-- No lock-in (not true now)
-- Allowed users to multi-task, by switching tabs in the browser 
-- Upgrading a software is tough, providing an upgraded version to support new OS, installing an upgraded version does not interest a user. Takes up time and bandwidth. 
+- Tablets and iPhones have local storage and computing power.
+- Your data is never safe with a SaaS vendor.
 
-Q: Why would someone choose a desktop software? Then vs now?
+Q: Why did web software replace desktop software?
+
+My thinking
+
+- The web enabled businesses to build and distribute software faster.
+- Businesses could reach customers directly.
+- It forced businesses to come online, if only to give the customer a way to reach them.
+- Customers didn’t have to install anything.
+- Smaller players had an equal opportunity to compete by offering better software.
+- No lock-in (no longer true).
+- One could multitask by switching tabs in the browser.
+- Upgrading software is a pain. Developers have to support new OS versions. Installing an upgrade is of very little interest to the user. Takes up time and bandwidth.
+
+Q: Why would somebody choose desktop software? Then vs. now?

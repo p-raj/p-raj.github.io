@@ -7,8 +7,10 @@ position: 31
 thought: true
 ---
 
-## Thought: Strange! As one gets older, instead of growing, they start shirking.
-One starts restraining the present, and the future possibilities; starts counting the age backwards.
-Strange, as in youth, all one has ever asked for is to grow old and explore the world.
+Strange! As one gets older, instead of growing, one starts shrinking.
 
-I do understand the biological reason now - https://www.youtube.com/playlist?list=PL44ABC9278E2EE706 (i think video #17)
+One starts limiting the possibilities of the present and the future. Starts counting one’s age backwards.
+
+Strange, as in one’s youth all one ever wanted was to grow up and explore the world.
+
+I do understand the [biological reason](https://www.youtube.com/playlist?list=PL44ABC9278E2EE706) now. (I think it’s video #17.)

@@ -7,4 +7,4 @@ position: 32
 thought: true
 ---
 
-Expectations makes you a victim
+Expectations make you a victim.

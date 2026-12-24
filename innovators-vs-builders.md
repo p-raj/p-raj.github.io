@@ -7,6 +7,6 @@ position: 15
 thought: true
 ---
 
-Ones living in the future, build technology.
+Those living in the future build technology.
 
-Ones living in the present, build product.
+Those living in the present build products.

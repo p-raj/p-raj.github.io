@@ -6,50 +6,45 @@ topic: "Work and communication"
 position: 23
 ---
 
-## Problem: solve documentation challenge
+## How do we keep documentation up to date?
 
-- up-to-date documentation
 - Reference
-- How tos
-- Tutorial 
-- FAQ 
+- How-tos
+- Tutorial
+- FAQ
 
-[HN](https://news.ycombinator.com/item?id=21289832)  
+[HN](https://news.ycombinator.com/item?id=21289832)
 
+Developer documentation tools are amazing at stitching the documentation together. How can the same information be used for a product doc, a customer support reference, a sales or marketing doc?
 
-Developer documentation tools are amazing, as they provide a way to stitch together the documentation. 
-Further, how can that be a product doc, how can that be a customer-support reference doc? How can that be a sales or marketing doc?
+- What would motivate everyone involved to keep the documentation up to date?
+- Documentation as information.
+- Documentation as a monitoring solution.
 
-- Align the documentation motivation. 
-- Documentation as information. 
-- Documentation as a monitoring solution. 
-
-  
 ## Idea: Automatically document the code
 
-- git commit keeps a track of changes made to the code
-- git commit message keeps a track of the \[#issue\]
-- \[#issue\] has the the complete description around the problem, description, RCA, documentation, decision 
+- A Git commit keeps track of the changes made to the code.
+- The commit message points to an issue.
+- The issue has the problem description, root cause analysis, documentation and the decision.
 
-Align the engineering team with the product and CS teams.
+Can we use this information to automatically publish release notes? Get engineering, product, customer success, sales and the customer on the same page.
 
-- release docs would automatically be published
+## Developer Logs
 
-Align the engineering team with sales, and the customer\]
-- https://medium.com/aiincube-engineering/developer-logs-3535c67e7315
-- [Many](https://about.gitlab.com/company/culture/all-remote/asynchronous/
-- [remote](https://buffer.com/resources/asynchronous-meetings/)\
-- [first](https://www.loom.com/blog/asynchronous-meeting) companies have been moving their meetings, stand ups, onboarding and kick-offs to be asynchronous. It’s not a silver bullet, but makes a lot of sense when your team is spread out across many timezones. Inspired by this, we’ve tried to combine async standup meetings with a local “Stackoverflow” and came up with what we call “Developer Logs”.
+A lot of remote teams are moving towards [asynchronous work](https://about.gitlab.com/company/culture/all-remote/asynchronous/), be it [meetings](https://buffer.com/resources/asynchronous-meetings/), stand-ups, onboarding or [kickoffs](https://www.loom.com/blog/asynchronous-meeting). It’s no silver bullet, but it makes a lot of sense when your team is spread across time zones.
+
+Inspired by this, we’ve tried combining asynchronous stand-ups with a local Stack Overflow. We call it [Developer Logs](https://medium.com/aiincube-engineering/developer-logs-3535c67e7315).
 
 ## Project Progress-Bar
 
-For every tech tutorial out there, there should be a parallel track progress bar which can provide the user with a set of questions. Based on the quality of the user's answers, the progress bar should suggest the proper track.
+For every tech tutorial, I’d like to see a progress bar running parallel to the chapters. Ask the user a few questions and, depending on the answers, suggest which track to follow.
 
-Visualization - Tree like structure - parallel to the chapters
+I am thinking of a tree-like structure. Connect the concepts to show which ones you need to understand before proceeding any further.
 
--   the concepts would be attached to one another, one or more flowing into each other - thus displaying a proper dependency on the topics a user needs to know before proceeding any further
--   The user can select any topic card and the card expands to display the user with a set of questions
--   practical questions - should you use hashmaps to store integers, etc
--   definition questions - what are hashmaps
--   programming questions - what would be the output of the code
--   this way the user can read about the topics and test their knowledge of the programming language or programming concepts
+Click on a topic card and it expands to display a set of questions.
+
+- Practical — Should you use a hash map to store integers?
+- Definition — What’s a hash map?
+- Programming — What would be the output of this code?
+
+This way one can test one’s understanding of the programming language and the concepts while reading about them.

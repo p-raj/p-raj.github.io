@@ -6,45 +6,37 @@ topic: "Software and interfaces"
 position: 9
 ---
 
-## NoDo <Note-Doc>
+## NoDo — Note-Doc
 
-> Fastest, most performant, individual contribution space, that evolves with contributors
+> A fast, personal writing space that evolves with its contributors.
 
-### Philosophy -
+### Philosophy
 
-There are, fundamentally, 2 classes of software
-- standalone and used by one person to create information
-- networked software - used to distribute information and collaborate. 
-    
-This means that the primary force driving the software forward should differ for both the classes of software.
+There are, fundamentally, two classes of software.
 
+- Standalone software, used by one person to create information.
+- Networked software, used to distribute information and collaborate.
 
-Notes is primarily a standalone product, wherein a user can take notes, as quickly as possible. 
-The collaboration built on top of the Notes is flawed, this makes the standalone product suck, by overloading it with all the collaboration overhead.
+The primary force driving each of these classes of software forward should differ.
 
+Notes is primarily a standalone product. I should be able to take a note as quickly as possible. The way we’ve built collaboration on top of Notes makes the standalone product suck. I have to put up with the overhead of collaboration even when I am writing a note to myself.
 
-NoDo is an old way of thinking about the notes, that is notes as standalone software, and fundamentally a new way of thinking about how to add collaboration to the notes. Collaboration should not be a performance overhead or distraction, every new node or collaborator should add value to the complete doc.
+NoDo is an old way of thinking about notes as standalone software and a new way of thinking about how to add collaboration to it. Every additional node, every collaborator, should add value to the document. Why should it slow me down or distract me?
 
-  
-## NoDo is a replacement for - Paper, Confluence, GDocs, Coda?
+## Can NoDo replace Paper, Confluence, GDocs, Coda?
 
-## Use Case -
-- A personal [ Notes + Tasks ] writing app
-- Clean, minimal, functional
-- A collaboration app, that works with the collaborator’s own tools, that is, their own notes app, or tasks app
-- Helping remote teams collaborate, while being productive with their own set of tools
-    
+### Use cases
 
-### Features - 
-- Fast, beautiful, minimal, distraction-free
-- Never come in between a user and their note-taking flow
-- 2 way, deep integration with other tools
-- Everyone can bring their own tool - BYOT  ¯\_(ツ)_/¯
-- Notes tool 
-- Task List
-- [PLUGINS] - below
-- [SPACES] - below
-- [TABLES] - below
+- A personal writing app for notes and tasks. Clean, minimal, functional.
+- A collaboration app that works with the other person’s notes app, task list, etc.
+- Remote teams working together, each with their own set of tools.
+
+### Features
+
+- Fast, beautiful, minimal, distraction-free.
+- Never come between a user and the note they’re trying to take.
+- Deep, two-way integrations. Bring your own tool — BYOT `¯\_(ツ)_/¯`
+- Notes, task lists, plugins, spaces and tables.
 
 #### Inspirations
 
@@ -58,54 +50,51 @@ NoDo is an old way of thinking about the notes, that is notes as standalone soft
 
 ![](https://lh6.googleusercontent.com/CfrQy210KN9Acvt-gVkDs0ejel9KAERIJY9DFMDO83bbS7724L9D_55RFN8RpS5RmmtJCqh2gmO78f8Tj3g4UEF_AtZrIM2lfd1eFsXrUCMeOTzVrEaXBnpbZiEvOp6EP-io0mor)
 
-  
 
--   Contd...
-- Runs on any platform
-	- Old laptop
-	- Old browser
-- Write first, sync later    
+
+### Write first, sync later
+
+- Runs on any platform. Old laptop, old browser, etc.
 - Slash commands
-	- /image from <url> place <left side> size <30x30>
-	- /table from <url> with columns <x, y, z>
-	- /mute
-	- /section for <collaborator>
-	- /todo <id> completed
-- Plugins like FIGMA, help a user extend the NoDo with useful components
-	- Whiteboard plugins
-	- Calendar plugins
-	- Named-entity recognition tool
-	- Compile to HTML, Publish as a webpage
-	- Image component
-		- OCR for handwritten scans
-		- Write over images
--   Integration | a continuously evolving web of user’s information
-	- Tweets
-	- Photos
-	- Screenshots
-	- Posts
-	- Kindle highlights
-- Two-way syncing tables, connected to external data sources
-	- Databases
-	- Excel
-	- GSheets
-    
--   <SPACE> - private spaces for collaborators, to write their own notes, and build their own agenda
-	- Space/ Section/ - something
-	- A hierarchical web of documents
-	- Expand/ Collapse the <SPACE> from the main doc, to view the complete contents
-	- The collapsed state would show the highlights from the SPACE
-	- <SPACE> would always be owned by a single <OWNER>
-	- <SPACE> sections could be marked - public, private
-	- To add to the <SPACE> - use the <COLLABORATION TOOLBAR> - similar to writing on the margins of a book’s page
-    
+  - `/image from <url> place <left side> size <30x30>`
+  - `/table from <url> with columns <x, y, z>`
+  - `/mute`
+  - `/section for <collaborator>`
+  - `/todo <id> completed`
 
-### Challenge
-- Every collaborator would be using their own set of tools, this makes live-syncing extremely hard, but we have decided to prioritize the note-taking experience, so take notes and sync later is a perfect mechanism
-- <SPACES> are lazily loaded
-- The NoDo can be extremely large, only load 3 pages in the memory at a time - The page Visible, the page-up page and the page-down page. Unload any pages beyond these 3 pages from the memory.
+### Plugins
 
-### Interface - 
+Like Figma, let users extend NoDo with components they find useful.
+
+- Whiteboard
+- Calendar
+- Named entity recognition
+- Compile to HTML and publish as a webpage
+- Images — OCR for handwritten scans, write over images
+
+### Integrations
+
+A continuously evolving web of the user’s information. Tweets, photos, screenshots, posts, Kindle highlights, etc.
+
+Tables with two-way sync to external data sources — databases, Excel, Google Sheets.
+
+### Spaces
+
+Private spaces for collaborators to write their own notes and build their own agendas.
+
+- A space, a section, something along those lines. A hierarchical web of documents.
+- Expand or collapse a space within the main document. When collapsed, it shows the highlights.
+- A space always has a single owner.
+- Sections within a space can be public or private.
+- Use the collaboration toolbar to add to a space. Similar to writing in the margins of a book.
+
+### Challenges
+
+Everybody is using their own set of tools. This makes live sync extremely difficult. We’ve decided to prioritize the note-taking experience. Take notes first, sync later.
+
+Load spaces lazily. A NoDo document can be extremely large. Keep only three pages in memory at a time — the visible page, the one above and the one below. Unload the rest.
+
+### Interface
 
 ![](https://lh5.googleusercontent.com/UlvfYFcMoqIIL9tYCYFoJw7J42jx2-5Kfg0tHybKe4liODLEX5b4aV5A6z2LOg4KzT84zYPwRt4d86iJ5s2cuJsca3V53ZBe4xc_3VjpLOz_0BNRsmrL9HB6OX4SsHkxc8Dc4X5F)
 
