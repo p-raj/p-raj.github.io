@@ -1,3 +1,10 @@
+## December 2026
+
+- [Things I keep coming back to](essays/index.html) — 34 essays
+- [Questions 2026](questions-2026/index.html) — 11 questions I asked on Hacker News
+
+## Earlier notes
+
 - [Abstraction](https://p-raj.github.io/abstraction.html)
 - [Angered by Question](https://p-raj.github.io/angered-by-questions.html)
 - [Inevitable](https://p-raj.github.io/arrow-of-future.html)

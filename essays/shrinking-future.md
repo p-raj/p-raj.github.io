@@ -1,0 +1,13 @@
+# Why does the future shrink as we grow older?
+
+Strange! As kids we can’t wait to grow older. As adults we start counting our age backwards.
+
+Eg. if it takes me 10 years to become a scientist, at 40, I would be 50 by the time I become one.
+
+What would I be doing for those 10 years?
+
+Science, I presume.
+
+---
+
+[All essays](index.html) · [Next](calendar.html)
