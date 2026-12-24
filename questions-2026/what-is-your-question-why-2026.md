@@ -11,7 +11,9 @@ How close can we get to building things at the speed of thought?
 
 I thoroughly enjoy working with a customer who has a very clear understanding of the problem and a very vague idea of the solution.
 
-Somewhere during the discussion you have an idea. You try explaining it to the customer. Blank. Draw a few boxes on a piece of paper, walk him through the steps, he gets excited, takes the pen from you and starts modifying the diagram.
+Somewhere during the discussion you have an idea. You try explaining it to the customer. Blank.
+
+Draw a few boxes on a piece of paper, walk him through the steps. He gets excited, takes the pen from you and starts modifying the diagram.
 
 I find this part of product development extremely interesting. The cost of making a change is negligible. Both of us can make the change. The feedback is immediate.
 
@@ -21,7 +23,7 @@ At some point the customer loses the ability to make a change. Depending upon my
 
 Some of the ideas we had while drawing those boxes would have been impossible to implement. Some would have been plain stupid. I would have liked to find that out while the customer was still sitting across the table.
 
-Why this question? I think I have lost out on a lot of interesting problems in the time it took me to acquire the skills required to even attempt solving them.
+I think I have lost out on quite a few interesting problems while I was busy acquiring the skills required to solve them.
 
 *December 19, 2026 · [HN discussion](https://news.ycombinator.com/item?id=50965661)*
 

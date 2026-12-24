@@ -9,17 +9,23 @@ day: 18
 
 The data is available in real time. The decision is still taken on Monday.
 
-Eg. at some point in time it probably took an entire weekend to consolidate the data from multiple locations and prepare a report for Monday morning.
+Eg. say it took us the entire weekend to consolidate the data from multiple locations and prepare a report for the Monday morning meeting.
+
+Now the report is available on Friday evening.
+
+When is the meeting?
 
 What should one automate here?
 
-I’d start from scratch. Pick up an existing business. Spend some time with the people who have been around long enough to remember why certain things are done the way they are.
+Pick an existing business. Spend some time with the people who have been around long enough to remember why certain things are done the way they are.
 
-I would like to do this exercise with a software company. Assume I have a few customers, an understanding of the problem, a handful of people and access to as many agents as required.
+Now, if I were to start the same business from scratch, which of these processes would I introduce on day 1?
 
-How do we go about delivering the first feature to a customer? The second one? At what point do we need a project management tool, a daily stand-up, a product manager? Which of these would we end up introducing a lot earlier than we do today?
+Eg. take a software company. Assume I have a few customers, an understanding of the problem, a handful of people and access to as many agents as required.
 
-Starting from scratch, for me, would also mean having to justify the introduction of every process I am otherwise very comfortable recommending to somebody else.
+How do we go about delivering the first feature to a customer? The second one? At what point do we need a project management tool, a product manager? Which of these would we end up introducing a lot earlier than we do today?
+
+I am quite comfortable recommending a daily stand-up to somebody else. At what point would I introduce one in my own company?
 
 *December 18, 2026 · [HN discussion](https://news.ycombinator.com/item?id=50951492)*
 

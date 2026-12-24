@@ -10,7 +10,7 @@ How often have I gone back to studying when I should have gone back to the custo
 
 I enjoy studying. I also enjoy building products, especially when I know who I am building the product for and have a clear understanding of the problem.
 
-What I find difficult is to keep working on an idea when I am unsure if anybody would use the product. More so if a few companies have already tried solving the problem and failed.
+I find it difficult to keep working on an idea when I am not sure anybody would use the product. More so if a few companies have already tried solving the problem and failed.
 
 There are two very different reasons for me to stop working on a product.
 

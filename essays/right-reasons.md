@@ -8,7 +8,7 @@ position: 30
 
 If the prediction was right and the reasoning was wrong, how many marks do I get?
 
-In 2020, I’d made a bunch of predictions. One of them was that gold prices would hit an all-time high.
+In 2020, I made [a bunch of predictions](/askhn-a-new-decade-any-predictions.html). One of them was that gold prices would hit an all-time high.
 
 I’d been thinking about the semiconductor industry, the new hardware we’d need to run software, etc.
 
@@ -20,7 +20,9 @@ Suppose I’d written down the entire reasoning, with the exception of the last 
 
 I’d like to try this with the next set of predictions.
 
-Write down what I expect to happen. Write down why. Then, somewhere in between, write down a few things I should be able to observe along the way if my reasoning is correct.
+Write down my reasoning. What all should I be able to observe along the way if I am right? Write that down as well.
+
+Last line, the prediction.
 
 Come back to it a year later. Cover the last line.
 

@@ -13,8 +13,8 @@ What would I like a weekly digest to send me in such a week?
 I am trying to figure out how to categorize the information I come across.
 
 - I already know this.
-- I didn’t know this, relevant to what I am doing.
-- I didn’t know this, irrelevant to what I am doing.
+- I didn’t know this. Relevant to what I am doing.
+- I didn’t know this. Irrelevant to what I am doing.
 - Interesting, yet to be established.
 
 The last one can belong to any of the first three. Also, a lot of things that I am interested in today would have fallen in the third category a few years ago.

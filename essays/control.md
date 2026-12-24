@@ -6,11 +6,11 @@ topic: "Building software"
 position: 28
 ---
 
-Thought: The product should be configurable by the end user, how it looks, how it works, the whole damn thing.
+Thought: The product should be configurable by the end user. How it looks, how it works, the whole damn thing.
 
 Another thought: People have absolutely no interest in building software. They have a job to do.
 
-Eg. I need to send an invoice. What would be the ideal time for an invoicing software to ask me to configure my invoicing workflow?
+Eg. I need to send an invoice. What would be the ideal time for the invoicing software to ask me to configure my invoicing workflow?
 
 How the hell would I know what my workflow is? I am sending out my first invoice.
 

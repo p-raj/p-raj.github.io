@@ -12,7 +12,7 @@ I have the freedom to disagree with the agent’s solution. Ideally, the agent s
 
 Does having the final say on the release make us unequal?
 
-Consider two human beings working on the same product. One understands the implementation better, the other has a better understanding of the customer’s problem. Both have a say in what gets built. Only one of them has the authority to release the product.
+Consider two human beings working on the same product. One understands the implementation better. The other has a better understanding of the customer’s problem. Both have a say in what gets built. Only one of them has the authority to release the product.
 
 Now replace either one of them with an agent.
 

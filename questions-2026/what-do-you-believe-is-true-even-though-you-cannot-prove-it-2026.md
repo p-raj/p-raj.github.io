@@ -13,13 +13,13 @@ I can understand giving up on an idea because I don’t know how to build it. I 
 
 Eg. while thinking about a software product, I am making a lot of assumptions around the availability of data, processing power, cost of development, distribution, the number of people I would need to work with, etc. I doubt if I explicitly make a list of these assumptions every time I have an idea.
 
-Now, say, overnight, one of these constraints ceases to exist.
+Say one of these constraints disappears overnight.
 
 I can go back to my list of ideas and identify the ones that have become feasible. What about the ideas that never made it to the list?
 
 I am curious about the kind of problems somebody learning to program today, with access to agents from day 1, would attempt to solve. Especially the ones I would have advised him against attempting, based on my experience.
 
-How long does it take for an improvement in our capabilities to reflect in our imagination?
+What I can build changed overnight. How long before my imagination catches up?
 
 *December 22, 2026 · [HN discussion](https://news.ycombinator.com/item?id=51005919)*
 

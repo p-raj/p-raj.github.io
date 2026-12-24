@@ -19,7 +19,9 @@ What if we were to put an upper limit on the number of times the entire applicat
 
 Eg. 5 interruptions per user per day, across modules, across devices. Who gets to use the 5?
 
-A “rate us” prompt at the time of checking out would probably lose out to a payment failure. What if the first 5 have already been consumed?
+My payment fails at checkout. I would like to know about it.
+
+What if you’ve already used up the fifth interruption asking me to rate the app?
 
 Another problem. I might be using 20 such applications.
 

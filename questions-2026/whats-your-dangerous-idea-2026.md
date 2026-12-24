@@ -13,7 +13,7 @@ I think we grossly overestimate the complexity of a problem when we judge it by 
 
 Eg. try figuring out how difficult it is to get a feature delivered to a customer by studying the workings of a large software company.
 
-A requirement has to be documented, prioritized, broken down into tasks, assigned to teams, dependencies identified, progress tracked, communicated to all the stakeholders, escalated, reprioritized, etc.
+Document the requirement, prioritize it, break it down into tasks, assign them to teams, identify dependencies, track progress, communicate the progress to all the stakeholders, escalate, reprioritize, etc.
 
 Now, put the customer and the developer in the same room.
 
@@ -25,11 +25,11 @@ Add another developer, another customer, a few more products, distribute the tea
 
 We have entire industries catering to the second problem. I am a part of one.
 
-What makes this idea dangerous?
+Now I can build an agent to send you status updates.
 
-Given access to intelligent agents, we can now go about automating every single one of these activities. There’s a very strong economic incentive for each one of us to establish how indispensable the activity we are automating is to the organization.
+If I charge you per status update, how interested would I be in bringing down the number of status updates you need?
 
-Who, amongst us, has an incentive to go back to the customer and the developer sitting in the same room and figure out how long we can keep the two of them there?
+How much would you pay me to put you and the developer in the same room?
 
 *December 23, 2026 · [Edge question](https://www.edge.org/annual-question/what-is-your-dangerous-idea)*
 

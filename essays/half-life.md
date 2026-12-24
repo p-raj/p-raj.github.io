@@ -15,13 +15,13 @@ Assuming he hasn’t been actively working on it, there are two things happening
 - He is forgetting how the software works.
 - The software is changing.
 
-There’s an interesting third possibility. He remembers very clearly how a certain piece of software works, which, unfortunately for him, has been rewritten.
+There’s a third possibility. He remembers exactly how the software worked six months ago. Unfortunately for him, somebody has since rewritten it.
 
 Would a new joinee, with no preconceived notions about the implementation, have an advantage here?
 
-With multiple agents working on the same codebase, I am interested in knowing at what rate my understanding of the system deteriorates while I am actively working on it.
+Now, with multiple agents working on the same codebase, how fast does my understanding of the system deteriorate while I am actively working on it?
 
-Eg. I ask an agent to change the behavior of a feature. I go through the changes, verify the behavior, all good. Another agent, working on some other feature, has changed the circumstances under which the first feature gets invoked.
+Eg. I ask an agent to change the behavior of a feature. I go through the changes, verify the behavior. All good. Another agent, working on some other feature, has changed the circumstances under which the first feature gets invoked.
 
 I understand both the changes individually.
 

@@ -9,7 +9,7 @@ day: 17
 
 What is all this work for?
 
-I doubt if the question has disappeared. I think we have answered it for a certain period of our lives and conveniently extended the validity of the answer to the rest of our lives.
+I doubt if the question has disappeared. I think we answered it once and conveniently extended the validity of the answer to the rest of our lives.
 
 Eg. I work to be financially independent.
 

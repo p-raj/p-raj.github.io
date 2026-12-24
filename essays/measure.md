@@ -6,7 +6,7 @@ topic: "What we can see"
 position: 13
 ---
 
-Give it a number, take its soul.
+[Give it a number, take its soul.](/numbered-soul.html)
 
 How many problems have I solved till date?
 
@@ -16,4 +16,6 @@ If yes, I have a very strong incentive to never revisit a problem I have solved 
 
 If no, what does the count signify?
 
-Interestingly, the problems I was unable to solve the second time around are the ones I am most interested in keeping a count of.
+How many problems have I solved once and failed to solve the second time around?
+
+Now, that’s a number I am interested in.

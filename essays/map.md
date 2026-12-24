@@ -22,6 +22,6 @@ The third one is interesting. Two businesses have to agree upon a future transac
 
 How many of the processes followed in an organization today can be traced back to the limitations of the software they were using at some point in time?
 
-And what happens when you sit down with the customer to gather requirements for a new software?
+And what happens when you sit down with the customer to gather requirements for the new application?
 
 “Feature request — provision to adjust excess payments against future purchases.”

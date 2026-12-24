@@ -8,7 +8,7 @@ position: 23
 
 How long can a company afford to be curious about a problem it has already solved for the customer?
 
-I would like to build a studio, continuously churning out products, some of which would eventually become independent companies. Get a bunch of exceptional people together, working on some very ambitious ideas. Eventually, a research institution.
+I would like to build a studio that continuously churns out products, some of which would eventually become independent companies. Get a bunch of exceptional people together, working on some very ambitious ideas. Eventually, a research institution.
 
 Why in this particular order?
 
@@ -20,7 +20,7 @@ Eg. the customer wants his report in under a second. You optimize the query, pre
 
 Why did the database arrive at such a shitty execution plan in the first place?
 
-How many of our customers are facing a similar problem, across products? How many people using this particular database are facing the same problem? Is it a problem with this particular implementation of a database or a problem with the underlying theory?
+How many of our customers are facing a similar problem, across products? How many people using this particular database are facing the same problem? Would switching databases solve the problem? Or is there a problem with the underlying theory?
 
 At what point in this discussion did we lose the customer?
 

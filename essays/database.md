@@ -11,12 +11,12 @@ How do you query a disagreement?
 
 Eg. is a patient allergic to a certain medicine?
 
-The patient says yes, the doctor disagrees. I can store both the responses, who said what, when, under what circumstances, the doctor’s reasoning, the patient’s past experiences, etc.
+The patient says yes. The doctor disagrees. I can store both responses. Who said what, when, under what circumstances, the doctor’s reasoning, the patient’s past experiences, etc.
 
 Now, I need a list of all the patients allergic to this medicine.
 
-A very interesting thing has happened here. While storing the information I was perfectly fine with two people disagreeing with each other. While retrieving the information, if I insist on a single list, somebody has to decide whose opinion carries more weight.
+While storing the information, I was perfectly fine with two people disagreeing with each other. While retrieving the information, if I insist on a single list, somebody has to decide whose opinion carries more weight.
 
-Probably the person writing the query has already made that decision.
+In all probability, the fellow who wrote the query has already decided.
 
 Who asked him?

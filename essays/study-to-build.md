@@ -18,6 +18,10 @@ I think this is where a curriculum helps. Somebody who has a better understandin
 
 One change I would like to make to the curriculum. Let the student carry forward a project from one semester to the next, across subjects.
 
-Eg. build a small store. Study data structures, change the way you store and retrieve the inventory. Study networking, open another store. Study databases, figure out how you ended up selling the same item twice.
+Eg. build a small store.
+
+- Study data structures. Change the way you store and retrieve the inventory.
+- Study networking. Open another store.
+- Study databases. Figure out how you ended up selling the same item twice.
 
 How much of the software you wrote in the first semester would you retain by the end of the fourth year?

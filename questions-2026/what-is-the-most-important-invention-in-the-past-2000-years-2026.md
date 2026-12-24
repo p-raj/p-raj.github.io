@@ -23,9 +23,11 @@ I tend to look at computing in terms of three activities.
 - Process the information.
 - Visualize the information.
 
-I think there’s a lot of scope for experimentation with the third one. Eg. the computer can simulate the behavior of a fairly complex system. How do I get an understanding of the system being simulated?
+I think there’s a lot of scope for experimentation with the third one. How do I develop an intuition for the system being simulated?
 
-What would be the impact of an improvement in my ability to comprehend the simulation on the design of the next machine?
+Eg. I can simulate the behavior of a processor. Can I see what kept it waiting while it was executing my program?
+
+Would I change the program or the processor?
 
 *December 15, 2026 · [HN discussion](https://news.ycombinator.com/item?id=50901285)*
 

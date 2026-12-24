@@ -9,7 +9,9 @@ day: 21
 
 The cost of producing a solution can approach zero while the cost of solving the problem remains unchanged.
 
-Eg. the problem is to get two people to agree upon something. The cost of communicating with each other has gone down drastically. What has been the corresponding reduction in the cost of arriving at an agreement?
+Eg. how much did it cost two people sitting in two different countries to talk to each other for an hour, 30 years ago? How much does it cost today?
+
+How much cheaper has it become to get the two of them to agree upon something?
 
 A few more examples.
 

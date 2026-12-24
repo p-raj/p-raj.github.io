@@ -8,7 +8,7 @@ position: 27
 
 If I could get software built for free, would I still pay for a SaaS subscription?
 
-Assuming I own the data, I can get an agent to build me a software application, specific to my requirements, on top of the data. My requirements change, I get another one built.
+Assuming I own the data, I can get an agent to build an application on top of it, specific to my requirements. My requirements change. I get another one built.
 
 What all do I need to carry forward from the previous application?
 

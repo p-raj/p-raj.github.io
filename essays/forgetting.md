@@ -10,11 +10,11 @@ An organization can forget how to innovate by remembering all its failures.
 
 What all does an organization forget when an employee leaves? And how much of it was worth forgetting?
 
-There’s a lot of focus on documenting the work done by an individual. Code, processes, decisions, how tos, handovers, etc.
+There’s a lot of focus on documenting the work done by an individual. Code, processes, decisions, how-tos, handovers, etc.
 
 How does one document the work that was consciously avoided?
 
-Eg. every now and then somebody in the team would come up with an idea and somebody else, who has been with the organization long enough, would say, “We have tried this earlier, doesn’t work.”
+Eg. every now and then somebody in the team comes up with an idea. Somebody who’s been around long enough says, “We have tried this earlier. Doesn’t work.”
 
 There are a few possibilities here.
 

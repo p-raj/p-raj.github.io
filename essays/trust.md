@@ -14,10 +14,12 @@ I had thought of this as a trade-off between the anxiety threshold of the person
 
 Missed out on one aspect of the communication.
 
-If we have agreed that you would get in touch with me in case of a delay, every day that I don’t hear from you, you are communicating to me that the work is progressing as expected.
+Say we agree that you’ll get in touch with me in case of a delay. Every day that I don’t hear from you, you are telling me that the work is progressing as expected.
 
-Now, say, on an earlier occasion you did get in touch with me, well in advance, about a possible delay. I got agitated, followed up with you twice a day, involved a few more people, etc. Eventually, you delivered on time.
+Now, on an earlier occasion you did get in touch with me, well in advance, about a possible delay. I got agitated, followed up with you twice a day, involved a few more people, etc. Eventually, you delivered on time.
 
 What are the chances of you getting in touch with me the next time you foresee a delay?
 
-I have, in a way, increased the cost of communicating with me. To offset the anxiety caused by the lack of communication, I would now have to introduce a daily stand-up.
+I have, in a way, increased the cost of communicating with me. Now I am getting anxious because I haven’t heard from you.
+
+Let’s have a daily stand-up.

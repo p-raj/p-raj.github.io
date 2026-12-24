@@ -26,7 +26,7 @@ A few of them, in no particular order.
 
 - How can there be hundreds of companies successfully selling solutions to the same problem and the customer still be pissed off about the problem?
 - Where is all the time saved by technology being spent?
-- What all have I stopped attempting to build because, the last time I checked, it was too expensive to build?
+- What all have I stopped attempting to build because it was too expensive the last time I checked?
 
 ### Myself
 

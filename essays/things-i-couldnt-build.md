@@ -8,7 +8,7 @@ position: 1
 
 I feel I am a better thinker than a builder.
 
-With a lot of my projects, somewhere in between what I had pictured and what I was able to deliver, I would stop. I’d go back, acquire the skills required to build whatever I was stuck with and either get back to the project or move on to something else.
+I would start working on a project, get stuck somewhere between what I had pictured and what I could build, and stop. I’d go back, acquire the skills required to build whatever I was stuck with and either get back to the project or move on to something else.
 
 With agents as teammates, I have gone back to every one of those projects.
 
@@ -22,4 +22,4 @@ I still feel there’s something to the idea. The vision itself was quite grand 
 
 Now, which skill was I supposed to go back and acquire?
 
-There’s another possibility that I hadn’t considered. How much of what I call thinking about a product actually happens while I am building it? If I give up halfway through building it, how do I know I was done thinking?
+How much of what I call thinking about a product actually happens while I am building it? If I give up halfway through building it, how do I know I was done thinking?
